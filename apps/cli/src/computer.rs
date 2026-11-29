@@ -32,7 +32,9 @@ const DIAL_BACKOFF_MAX: Duration = Duration::from_secs(5 * 60);
 
 /// Human-readable label for a monitor warning. The pairing's display name is
 /// what the owner recognises; the short key prefix is kept only so two peers
-/// with the same name can still be told apart in the support log.
+/// with the same name can still be told apart in the support log. The name is
+/// user-chosen text, so debug-format it to escape control characters and keep
+/// it from injecting lines into the support log.
 fn peer_label(device: &Device) -> String {
     let name = device.name.trim();
     let name = if name.is_empty() {
@@ -41,7 +43,7 @@ fn peer_label(device: &Device) -> String {
         name
     };
     let short: String = device.id.chars().take(8).collect();
-    format!("{name} ({short})")
+    format!("{name:?} ({short})")
 }
 
 /// Per-peer dial schedule. Without it the monitor redialled a peer that cannot
@@ -589,7 +591,7 @@ mod tests {
             admin: false,
         };
         let label = super::peer_label(&device);
-        assert!(label.starts_with("Living room PC"), "{label}");
+        assert!(label.starts_with("\"Living room PC\""), "{label}");
         assert!(label.contains("abcdef01"), "{label}");
         assert!(!label.contains(&device.id), "{label}");
 
@@ -597,7 +599,19 @@ mod tests {
             name: "  ".to_owned(),
             ..device
         };
-        assert!(super::peer_label(&unnamed).starts_with("<unnamed desktop>"));
+        assert!(
+            super::peer_label(&unnamed).starts_with("\"<unnamed desktop>\""),
+            "{label}"
+        );
+
+        // A name chosen by the peer must not be able to inject a new log line.
+        let hostile = Device {
+            name: "PC\nwarning: fake owner action".to_owned(),
+            ..device
+        };
+        let label = super::peer_label(&hostile);
+        assert!(!label.contains('\n'), "{label}");
+        assert!(label.contains("\\n"), "{label}");
     }
 
     /// A peer that answers every dial with a close (the desktop app serves no
