@@ -30,6 +30,20 @@ const DIAL_BACKOFF_BASE: Duration = MONITOR_POLL_INTERVAL;
 /// and closes the host's dial) is retried at most this often.
 const DIAL_BACKOFF_MAX: Duration = Duration::from_secs(5 * 60);
 
+/// Human-readable label for a monitor warning. The pairing's display name is
+/// what the owner recognises; the short key prefix is kept only so two peers
+/// with the same name can still be told apart in the support log.
+fn peer_label(device: &Device) -> String {
+    let name = device.name.trim();
+    let name = if name.is_empty() {
+        "<unnamed desktop>"
+    } else {
+        name
+    };
+    let short: String = device.id.chars().take(8).collect();
+    format!("{name} ({short})")
+}
+
 /// Per-peer dial schedule. Without it the monitor redialled a peer that cannot
 /// answer on every 5 s poll and on every heartbeat event, forever.
 #[derive(Default)]
@@ -182,14 +196,14 @@ impl CliComputerProvider {
                     let n = self.dial_backoff.lock().failed(&device.id, Instant::now());
                     support_logs::tracing::warn!(target: "praxi_support", reason = "component_warning",
                         "warning: remote desktop connect to {} failed (attempt {n}, backing off): {err}",
-                        device.id
+                        peer_label(device)
                     );
                 }
                 Err(MonitorConnectError::TimedOut) => {
                     let n = self.dial_backoff.lock().failed(&device.id, Instant::now());
                     support_logs::tracing::warn!(target: "praxi_support", reason = "component_warning",
                         "warning: remote desktop connect to {} timed out after {}s (attempt {n}, backing off)",
-                        device.id,
+                        peer_label(device),
                         MONITOR_CONNECT_TIMEOUT.as_secs()
                     );
                 }
@@ -557,6 +571,34 @@ pub fn spawn_peer_monitor(
 mod tests {
     use super::{DIAL_BACKOFF_BASE, DIAL_BACKOFF_MAX, DialBackoff};
     use std::time::Instant;
+
+    /// A monitor warning must name the desktop the owner paired, not only the
+    /// public key. The key is still useful, but only as a short prefix.
+    #[test]
+    fn monitor_warning_names_the_peer_not_its_full_key() {
+        use peer_network::{Device, Role};
+
+        let device = Device {
+            id: "abcdef0123456789abcdef0123456789abcdef0123456789abcdef".to_owned(),
+            name: "Living room PC".to_owned(),
+            role: Role::Desktop,
+            capabilities: vec!["desktop".to_owned()],
+            addr: None,
+            paired_at: 0,
+            pairing_generation: "gen".to_owned(),
+            admin: false,
+        };
+        let label = super::peer_label(&device);
+        assert!(label.starts_with("Living room PC"), "{label}");
+        assert!(label.contains("abcdef01"), "{label}");
+        assert!(!label.contains(&device.id), "{label}");
+
+        let unnamed = Device {
+            name: "  ".to_owned(),
+            ..device
+        };
+        assert!(super::peer_label(&unnamed).starts_with("<unnamed desktop>"));
+    }
 
     /// A peer that answers every dial with a close (the desktop app serves no
     /// RPC) must be retried with growing gaps, not on every 5 s poll.
