@@ -20,7 +20,7 @@ Du brauchst auf deinem eigenen Rechner weder SSH noch eine Schlüsseldatei noch 
 2. Drücke in Praxi auf **Befehl kopieren** und füge ihn dort ein. Der Befehl:
    - stellt sicher, dass die GitHub CLI (2.80 oder neuer) installiert ist, weil sie Signaturen prüft;
    - lädt das Installationsprogramm für **genau die Version herunter, aus der diese App gebaut wurde**;
-   - **prüft die signierte Build-Herkunft** (dieselbe Prüfung wie in [Linux-Dauerbetrieb](linux-host.md) und [Release](release-linux.md)); schlägt die Prüfung fehl, wird nichts installiert;
+   - **prüft die signierte Build-Herkunft** (dieselbe Prüfung wie in [Linux-Dauerbetrieb](linux-host.md) und [Release](../release-linux.md)); schlägt die Prüfung fehl, wird nichts installiert;
    - installiert das Dauerbetrieb-Preset mit einer Desktop-Sitzung und
    - gibt **einen Kopplungscode** aus, der mit `bot-pair:` beginnt.
 3. Füge den Code in Praxi ein (du kannst alles einfügen, was die Konsole ausgegeben hat; Praxi findet den Code) und drücke **Verbinden**.
@@ -94,7 +94,7 @@ Das Menü für den Rechner, **Deine Server**, listet jeden Server mit seinem Sta
 
 **Server aktualisieren** sagt zuerst, was passiert: Der Server startet für ein paar Sekunden neu, Bots darauf pausieren und machen weiter, deine Daten und Einstellungen bleiben erhalten, und die vorherige Version bleibt auf dem Server (`/opt/praxi.backup-<Zeit>`, nur die neueste). Danach verbindet es sich mit den Anmeldedaten, die beim Hinzufügen gespeichert wurden (es wird nichts Neues gespeichert), erstellt eine Kopie der Daten und führt dieselbe geprüfte Aktualisierung wie `bot host upgrade` aus: Es wird nur die zu dieser App passende Version installiert, nachdem ihre Signatur geprüft wurde. Schlägt etwas fehl, setzt das Installationsprogramm die vorherige Version zurück und die App sagt dir in klaren Worten, was passiert ist und was du tun sollst. **Details anzeigen** listet jeden Schritt.
 
-Für einen Server, der auf andere Weise hinzugefügt wurde (keine gespeicherte Anmeldung auf diesem Rechner), oder wenn dieser Rechner kein SSH nutzen kann, zeigt die App stattdessen die genauen Befehle zum Einfügen auf dem Server an: das geprüfte Bootstrap aus [Release der Linux-Serverpakete](release-linux.md) mit `--update --version <Tag>`. Nur der Eigentümer des Rechners kann eine Aktualisierung starten; ein gekoppeltes Telefon oder ein anderer Rechner kann es nicht.
+Für einen Server, der auf andere Weise hinzugefügt wurde (keine gespeicherte Anmeldung auf diesem Rechner), oder wenn dieser Rechner kein SSH nutzen kann, zeigt die App stattdessen die genauen Befehle zum Einfügen auf dem Server an: das geprüfte Bootstrap aus [Release der Linux-Serverpakete](../release-linux.md) mit `--update --version <Tag>`. Nur der Eigentümer des Rechners kann eine Aktualisierung starten; ein gekoppeltes Telefon oder ein anderer Rechner kann es nicht.
 
 ## Derzeitige Grenzen
 

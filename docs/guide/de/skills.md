@@ -49,7 +49,7 @@ Regeln:
 
 Ungültige Skill-Dateien werden mit einem Hinweis übersprungen, sie sind nicht fatal.
 
-Skills fließen auch in den Router ein: Die Stichwort- und Einbettungssuche der Entscheidungsleiter (K2) kann für eine Anfrage einen Skill vorschlagen (siehe [Workflows](workflows.md)).
+Skills fließen auch in den Router ein: Die Stichwort- und Einbettungssuche der Entscheidungsleiter (K2) kann für eine Anfrage einen Skill vorschlagen (siehe [Workflows](../workflows.md)).
 
 ## Einen Skill installieren
 
@@ -90,7 +90,7 @@ Ein Skill, den die Prüfung über „Niedrig" einstuft, wird erst installiert, w
 
 ## Geteilte Skills über die API verwalten
 
-Der lokale Eigentümer (nicht ein gekoppeltes Gerät) kann geteilte Skills über die Daemon-API erstellen, importieren, aktualisieren und löschen. Siehe [Geteilte Skills aus der lokalen App verwalten](skill-management-api.md).
+Der lokale Eigentümer (nicht ein gekoppeltes Gerät) kann geteilte Skills über die Daemon-API erstellen, importieren, aktualisieren und löschen. Siehe [Geteilte Skills aus der lokalen App verwalten](../skill-management-api.md).
 
 ## Festlegen, welche Skills ein Bot bekommt
 
