@@ -17,6 +17,7 @@
 //! Every route here is host-local: the peer router refuses `/v1/doctor*` to
 //! every paired device role (see `crate::peer`).
 
+use std::path::PathBuf;
 use std::sync::Arc;
 use std::time::{Duration, SystemTime};
 
@@ -355,6 +356,31 @@ pub(crate) async fn run_checks(s: &AppState, deadline: Instant, permit: &RunPerm
                 cli_provider::identity::installed_as_service(),
                 Some(data_for_node.as_path()),
             )
+        }),
+    );
+    // The daemon's own PATH/cwd, not the terminal's: a bot's shell_run uses
+    // these, and an old systemd unit can differ from a shell's PATH.
+    let path_env = s.detector().environment().clone();
+    let data_for_path = data_dir.clone();
+    add(
+        "daemon_path",
+        "daemon path",
+        Box::new(move || {
+            let path_dirs = std::env::split_paths(&std::env::var_os("PATH").unwrap_or_default())
+                .collect::<Vec<_>>();
+            let expected: Vec<PathBuf> = [
+                cli_provider::node_runtime::node_bin_dir(&data_for_path),
+                path_env.home_dir.as_ref().map(|h| h.join(".local/bin")),
+            ]
+            .into_iter()
+            .flatten()
+            .collect();
+            doctor::daemon_path::check(&doctor::daemon_path::Facts {
+                path_dirs: &path_dirs,
+                cwd: std::env::current_dir().ok().as_deref(),
+                expected: &expected,
+                service: cli_provider::identity::installed_as_service(),
+            })
         }),
     );
     if has_catalog {

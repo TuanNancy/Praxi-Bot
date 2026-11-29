@@ -17,6 +17,8 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::time::{Duration, SystemTime};
 
+pub mod daemon_path;
+
 use provider_catalog::{
     Auth, Catalog, ProviderConfig, ProviderEntry, ProviderSettings, config_path,
 };
