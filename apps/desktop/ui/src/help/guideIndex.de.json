@@ -1,5 +1,27 @@
 [
   {
+    "doc": "de/apps.md",
+    "title": "Apps verbinden (Dialog „Apps\")",
+    "headings": [
+      "Composio einmal verbinden",
+      "Eine App verbinden und verwalten",
+      "Was vor der Ausführung nachfragt",
+      "Home Assistant",
+      "REST-APIs",
+      "MCP-Server",
+      "Status von MCP-Servern",
+      "Verbindungen verwalten und sich abmelden",
+      "Direkte OAuth- und MCP-Server",
+      "Zugriff pro Bot",
+      "Eine hängende oder fehlgeschlagene Verbindung beheben",
+      "Die OAuth-Anmeldung bleibt bei „Warten auf die Anmeldung im Browser …\" hängen",
+      "Die Composio-Anmeldung hängt oder der Katalog aktualisiert sich nicht",
+      "„Die Seite für eine App konnte nicht vorbereitet werden\"",
+      "Ein lokaler MCP-Server zeigt „Fehler\" oder „In Quarantäne\""
+    ],
+    "summary": "Öffne Apps in der linken Leiste oder über die Befehlspalette (Ctrl/Cmd+K). Die Hauptansicht verbindet Apps über Composio. MCP-Server öffnet die Einstellungen für direkte, lokale und eigene MCP-Verbin…"
+  },
+  {
     "doc": "de/automate.md",
     "title": "Dinge automatisieren",
     "headings": [
@@ -281,6 +303,24 @@
     "summary": "Ein geplanter Job lässt einen Bot zu den Zeiten, die du wählst, von selbst etwas tun:"
   },
   {
+    "doc": "de/servers.md",
+    "title": "Einen Server hinzufügen",
+    "headings": [
+      "Die drei Möglichkeiten",
+      "Ich habe einen Server: ein Befehl",
+      "Auf dem Server (für Administratoren)",
+      "Ich brauche einen Server",
+      "Oracle Cloud kostenloser Tarif, kurz",
+      "Ein gemieteter Server",
+      "Ein zweiter Rechner zu Hause",
+      "Erweitert: Verbindung über SSH",
+      "Deine Server",
+      "Einen Server aktualisieren",
+      "Derzeitige Grenzen"
+    ],
+    "summary": "Ein Server ist ein anderer Rechner, der rund um die Uhr eingeschaltet bleibt, meistens einer, den du online mietest. Deine Bots können dort laufen, sodass sie weiterarbeiten, wenn dein eigener Rechne…"
+  },
+  {
     "doc": "de/settings.md",
     "title": "Einstellungen",
     "headings": [
@@ -292,6 +332,19 @@
       "Kleine Bildschirme"
     ],
     "summary": "Öffne die Einstellungen über das Kontomenü. Alles steckt auf zehn Seiten mit schlichten Namen."
+  },
+  {
+    "doc": "de/skills.md",
+    "title": "Skills",
+    "headings": [
+      "Wo Skills liegen",
+      "Einen schreiben",
+      "Einen Skill installieren",
+      "Die Skill-Bibliothek in der App",
+      "Geteilte Skills über die API verwalten",
+      "Festlegen, welche Skills ein Bot bekommt"
+    ],
+    "summary": "Ein Skill ist eine kurze Markdown-Anleitung, die einem Bot zeigt, wie er etwas Kniffliges macht, zum Beispiel „wie man ein eigenes Dropdown bedient\" oder „wie man sich in den Windows-Einstellungen zu…"
   },
   {
     "doc": "de/telegram.md",
