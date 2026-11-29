@@ -624,203 +624,203 @@
   },
   "apps": {
     "access": {
-      "all": "All bots",
-      "deletedBot": "deleted bot",
-      "label": "Who can use this app",
-      "noBotsYet": "There are no bots yet. Create a bot first.",
-      "nobody": "No bot can use this app until you tick at least one.",
-      "notApplied": "{{name}}: not saved, this app was changed elsewhere (for example it is now open to all bots). Showing its current state.",
-      "save": "Save",
-      "savedToast": "{{name}}: bot access saved",
-      "some": "Only these bots"
+      "all": "Todos os bots",
+      "deletedBot": "bot excluído",
+      "label": "Quem pode usar este app",
+      "noBotsYet": "Ainda não há bots. Crie um bot primeiro.",
+      "nobody": "Nenhum bot pode usar este app até você marcar pelo menos um.",
+      "notApplied": "{{name}}: não salvo, este app foi mudado em outro lugar (por exemplo, agora está aberto a todos os bots). Mostrando o estado atual.",
+      "save": "Salvar",
+      "savedToast": "{{name}}: acesso do bot salvo",
+      "some": "Só estes bots"
     },
     "advanced": {
-      "localTitle": "Local developer servers",
-      "title": "Custom MCP server",
-      "tokenCards": "Services with an access token",
-      "tokenHint": "These ask for a personal token you create yourself. Most services connect without one through Composio on the main screen."
+      "localTitle": "Servidores locais de desenvolvimento",
+      "title": "Servidor MCP personalizado",
+      "tokenCards": "Serviços com token de acesso",
+      "tokenHint": "Estes pedem um token pessoal que você cria. A maioria dos serviços conecta sem ele pelo Composio na tela principal."
     },
     "auth": {
-      "expiredToast": "The {{name}} sign-in was not finished within {{minutes}} minutes and was cancelled.",
-      "signIn": "Sign in",
-      "signOut": "Sign out",
-      "signedInToast": "{{name}}: signed in",
-      "signedOutToast": "{{name}}: signed out",
-      "waiting": "Waiting for the browser sign-in…"
+      "expiredToast": "O login de {{name}} não terminou em {{minutes}} minutos e foi cancelado.",
+      "signIn": "Entrar",
+      "signOut": "Sair",
+      "signedInToast": "{{name}}: conectado",
+      "signedOutToast": "{{name}}: desconectado",
+      "waiting": "Aguardando o login no navegador…"
     },
-    "botsAll": "All bots",
-    "botsNone": "No bots",
+    "botsAll": "Todos os bots",
+    "botsNone": "Nenhum bot",
     "botsSome": "Bots: {{names}}",
-    "catalogSection": "Discover",
+    "catalogSection": "Descobrir",
     "changed": {
-      "advice": "Only turn it back on if you trust this app and the new wording looks right.",
-      "after": "What it says now",
-      "approve": "Trust the new version",
-      "before": "What you approved",
-      "intro": "{{name}} changed how it describes “{{tool}}”. The tool is switched off, and Praxi cannot use it, until you decide.",
-      "newIntro": "{{name}} offers a tool, “{{tool}}”, that you never approved. It is switched off, and Praxi cannot use it, until you decide.",
-      "other": "Something you cannot see in the text changed too (for example hidden characters).",
-      "schema": "The inputs this tool accepts changed too.",
-      "title": "A tool changed after you approved it",
-      "toast": "{{name}}: new version of “{{tool}}” approved"
+      "advice": "Só volte a ligar se você confiar neste app e o novo texto parecer certo.",
+      "after": "O que diz agora",
+      "approve": "Confiar na nova versão",
+      "before": "O que você aprovou",
+      "intro": "{{name}} mudou a descrição de “{{tool}}”. A ferramenta está desligada e o Praxi não pode usá-la até você decidir.",
+      "newIntro": "{{name}} oferece uma ferramenta, “{{tool}}”, que você nunca aprovou. Ela está desligada e o Praxi não pode usá-la até você decidir.",
+      "other": "Algo que você não vê no texto também mudou (por exemplo caracteres invisíveis).",
+      "schema": "As entradas aceitas por esta ferramenta também mudaram.",
+      "title": "Uma ferramenta mudou depois que você a aprovou",
+      "toast": "{{name}}: nova versão de “{{tool}}” aprovada"
     },
     "component": {
-      "confirm": "Praxi will run this command to install {{name}}:",
+      "confirm": "O Praxi executará este comando para instalar {{name}}:",
       "failed": {
-        "exit": "The installer did not finish. Try again, or install it yourself from the official page.",
-        "not_detected": "The installer finished but the program was not found yet. Press Reconnect, or restart Praxi-Bot once.",
-        "timeout": "The installer took too long and was stopped.",
-        "unavailable": "The installer could not be started."
+        "exit": "O instalador não terminou. Tente de novo ou instale pela página oficial.",
+        "not_detected": "O instalador terminou, mas o programa ainda não foi encontrado. Pressione Reconectar ou reinicie o Praxi-Bot uma vez.",
+        "timeout": "O instalador demorou demais e foi parado.",
+        "unavailable": "Não foi possível iniciar o instalador."
       },
-      "install": "Install {{name}}",
-      "installing": "Installing {{name}}… this can take a minute.",
-      "manual": "Installing it from here is not possible on this computer. The official page shows how:",
+      "install": "Instalar {{name}}",
+      "installing": "Instalando {{name}}… isso pode levar um minuto.",
+      "manual": "Não é possível instalar daqui neste computador. A página oficial mostra como:",
       "name": {
         "node": "Node.js",
         "uv": "uv"
       },
       "needs": {
-        "node": "This app needs Node.js, which runs JavaScript tools.",
-        "uv": "This app needs uv, a small Python tool runner."
+        "node": "Este app precisa do Node.js, que executa ferramentas JavaScript.",
+        "uv": "Este app precisa do uv, um pequeno executor de ferramentas Python."
       },
-      "openPage": "Open the official page",
-      "run": "Install",
-      "source": "Source: {{source}}"
+      "openPage": "Abrir a página oficial",
+      "run": "Instalar",
+      "source": "Origem: {{source}}"
     },
     "composio": {
       "advanced": {
-        "signOut": "Sign out of Composio",
+        "signOut": "Sair do Composio",
         "title": "Composio"
       },
       "catalogError": {
-        "failed": "The app list could not be refreshed: showing the saved one.",
-        "offline": "No connection: showing the saved app list.",
-        "rate_limited": "Composio is busy: showing the saved app list.",
+        "failed": "Não foi possível atualizar a lista de apps: mostrando a salva.",
+        "offline": "Sem conexão: mostrando a lista salva de apps.",
+        "rate_limited": "O Composio está ocupado: mostrando a lista salva de apps.",
         "unauthorized": "O Composio já não aceita o login guardado: a lista de apps guardada está a ser mostrada."
       },
-      "disconnectedLocal": "{{name}} was removed here. Remove it in the Composio dashboard too.",
-      "expiredHint": "The sign-in ran out. Reconnect to continue.",
-      "failedHint": "The sign-in did not finish. Try again.",
-      "getKey": "Open the Composio key page",
-      "keyHint": "Checked immediately, then kept in your system keychain. It is never shown again.",
-      "keyLabel": "Composio API key",
-      "keySave": "Save key",
+      "disconnectedLocal": "{{name}} foi removido aqui. Remova também no painel do Composio.",
+      "expiredHint": "O login expirou. Reconecte para continuar.",
+      "failedHint": "O login não terminou. Tente de novo.",
+      "getKey": "Abrir a página da chave Composio",
+      "keyHint": "Verificado na hora e guardado no cofre de chaves do sistema. Nunca é mostrado de novo.",
+      "keyLabel": "Chave de API do Composio",
+      "keySave": "Salvar chave",
       "link": {
-        "waiting": "Waiting for you in the browser…"
+        "waiting": "Aguardando você no navegador…"
       },
-      "loadFailed": "The app list could not be loaded.",
-      "loadMore": "Show more",
-      "loading": "Loading apps…",
-      "noResults": "No matching apps.",
+      "loadFailed": "Não foi possível carregar a lista de apps.",
+      "loadMore": "Mostrar mais",
+      "loading": "Carregando apps…",
+      "noResults": "Nenhum app correspondente.",
       "relogin": "Entrar no Composio novamente",
-      "retry": "Try again",
+      "retry": "Tentar de novo",
       "state": {
-        "active": "Connected",
-        "expired": "Sign-in expired",
-        "failed": "Not finished",
-        "not_connected": "Not connected",
-        "pending": "Signing in"
+        "active": "Conectado",
+        "expired": "Login expirado",
+        "failed": "Não terminado",
+        "not_connected": "Não conectado",
+        "pending": "Entrando"
       },
-      "waiting": "Waiting for you in the browser…"
+      "waiting": "Aguardando você no navegador…"
     },
-    "connect": "Connect",
-    "connectApp": "Connect {{name}}",
-    "connectNow": "Connect",
-    "connectedToast": "{{name}} connected",
+    "connect": "Conectar",
+    "connectApp": "Conectar {{name}}",
+    "connectNow": "Conectar",
+    "connectedToast": "{{name}} conectado",
     "custom": {
-      "add": "Add server",
-      "command": "Command"
+      "add": "Adicionar servidor",
+      "command": "Comando"
     },
-    "disconnect": "Disconnect",
-    "disconnectConfirm": "Disconnect this server?",
-    "disconnectedToast": "{{name}} disconnected",
+    "disconnect": "Desconectar",
+    "disconnectConfirm": "Desconectar este servidor?",
+    "disconnectedToast": "{{name}} desconectado",
     "error": {
-      "generic": "This app could not start. Open the details to see why.",
-      "hideDetails": "Hide details",
+      "generic": "Este app não conseguiu iniciar. Abra os detalhes para ver por quê.",
+      "hideDetails": "Ocultar detalhes",
       "hint": {
-        "closed": "The server stopped while starting. Open the details to see what it printed (for example Docker installed but not running), fix that, then press Reconnect.",
-        "config": "The server settings or a required secret are missing or invalid. Fix them and press Reconnect.",
-        "needs_folder": "Choose the one folder this app may read and write, then press Save and connect.",
-        "runtime_docker": "The docker command was not found on PATH. Install Docker (or add its folder to PATH), restart Praxi-Bot, then press Reconnect.",
-        "runtime_node": "Node.js was not found on PATH. Install it from the button above, or from https://nodejs.org, then press Reconnect.",
-        "runtime_other": "The program that starts this server was not found on PATH. Install it, add its folder to PATH or give its full path in the server settings, restart Praxi-Bot, then press Reconnect.",
-        "runtime_pipx": "pipx was not found on PATH. Install it from https://pipx.pypa.io (or add its folder to PATH), restart Praxi-Bot, then press Reconnect.",
-        "runtime_uv": "uv was not found on PATH. Install it from the button above, or from https://docs.astral.sh/uv/, then press Reconnect.",
-        "spawn": "The server program could not be started. Check the command in the server settings, then press Reconnect.",
-        "timeout": "The server did not answer in time. The first start can be slow while packages download; press Reconnect to try again."
+        "closed": "O servidor parou ao iniciar. Abra os detalhes para ver o que mostrou (por exemplo Docker instalado, mas não rodando), corrija e pressione Reconectar.",
+        "config": "As configurações do servidor ou um segredo obrigatório estão faltando ou são inválidos. Corrija e pressione Reconectar.",
+        "needs_folder": "Escolha a única pasta que este app pode ler e alterar e pressione Salvar e conectar.",
+        "runtime_docker": "O comando docker não foi encontrado no PATH. Instale o Docker (ou adicione a pasta ao PATH), reinicie o Praxi-Bot e pressione Reconectar.",
+        "runtime_node": "O Node.js não foi encontrado no PATH. Instale pelo botão acima ou em https://nodejs.org e pressione Reconectar.",
+        "runtime_other": "O programa que inicia este servidor não foi encontrado no PATH. Instale-o, adicione a pasta ao PATH ou informe o caminho completo nas configurações do servidor, reinicie o Praxi-Bot e pressione Reconectar.",
+        "runtime_pipx": "O pipx não foi encontrado no PATH. Instale em https://pipx.pypa.io (ou adicione a pasta ao PATH), reinicie o Praxi-Bot e pressione Reconectar.",
+        "runtime_uv": "O uv não foi encontrado no PATH. Instale pelo botão acima ou em https://docs.astral.sh/uv/ e pressione Reconectar.",
+        "spawn": "Não foi possível iniciar o programa do servidor. Confira o comando nas configurações e pressione Reconectar.",
+        "timeout": "O servidor não respondeu a tempo. O primeiro início pode ser lento enquanto os pacotes são baixados; pressione Reconectar para tentar de novo."
       },
-      "message": "Error",
-      "noStderr": "The server printed nothing before it stopped.",
-      "showDetails": "Show details",
-      "stderr": "What the server printed"
+      "message": "Erro",
+      "noStderr": "O servidor não mostrou nada antes de parar.",
+      "showDetails": "Mostrar detalhes",
+      "stderr": "O que o servidor mostrou"
     },
     "folder": {
-      "hint": "Only this folder is shared with the app. Praxi-Bot's own data and your password or sign-in folders can never be shared.",
-      "label": "Folder the bot may read and write",
-      "missing": "Choose a folder first.",
-      "placeholder": "Full path, for example C:\\Users\\you\\Documents",
-      "save": "Save and connect"
+      "hint": "Só esta pasta é compartilhada com o app. Os dados do próprio Praxi-Bot e suas pastas de senhas ou login nunca podem ser compartilhados.",
+      "label": "Pasta que o bot pode ler e alterar",
+      "missing": "Escolha uma pasta primeiro.",
+      "placeholder": "Caminho completo, por exemplo C:\\Users\\voce\\Documents",
+      "save": "Salvar e conectar"
     },
-    "getKey": "Get API key",
+    "getKey": "Pegar chave de API",
     "group": {
-      "all": "All",
-      "business": "Business",
-      "communication": "Communication",
-      "dev": "Dev",
-      "finance": "Finance",
-      "label": "Categories",
-      "other": "Other",
-      "productivity": "Productivity",
+      "all": "Todos",
+      "business": "Negócios",
+      "communication": "Comunicação",
+      "dev": "Desenvolvimento",
+      "finance": "Finanças",
+      "label": "Categorias",
+      "other": "Outro",
+      "productivity": "Produtividade",
       "social": "Social"
     },
-    "manage": "Manage",
-    "missingSecret": "Enter every required secret.",
-    "reconnect": "Reconnect",
-    "search": "Search apps",
-    "secretHint": "Secrets are stored in your OS keychain and never shown again.",
+    "manage": "Gerenciar",
+    "missingSecret": "Digite todos os segredos obrigatórios.",
+    "reconnect": "Reconectar",
+    "search": "Buscar apps",
+    "secretHint": "Segredos ficam no cofre de chaves do sistema e nunca são mostrados de novo.",
     "sheet": {
-      "app": "Opening {{name}}'s own page…",
-      "cancelled": "Cancelled.",
+      "app": "Abrindo a página própria de {{name}}…",
+      "cancelled": "Cancelado.",
       "failed": {
         "app_link": "The page for {{name}} could not be prepared. Try again.",
-        "app_open": "The page for {{name}} could not be opened.",
+        "app_open": "Não foi possível abrir a página de {{name}}.",
         "login_expired": "O Composio já não aceita o login guardado, por isso o {{name}} ainda não pode ser ligado. Entra no Composio novamente.",
-        "login_failed": "The sign-in did not finish. Try again.",
-        "login_open": "The sign-in page could not be opened.",
+        "login_failed": "O login não terminou. Tente de novo.",
+        "login_open": "Não foi possível abrir a página de login.",
         "rate_limited": "O Composio está ocupado neste momento. Espera um minuto e tenta o {{name}} outra vez.",
         "upstream": "Não foi possível contactar o Composio ou ele não respondeu. Verifica a ligação do computador onde os bots correm e tenta outra vez."
       },
-      "opened": "{{name}}'s page is open in your browser. Allow access there; it shows up as Connected here."
+      "opened": "A página de {{name}} está aberta no seu navegador. Autorize lá; aqui aparecerá como Conectado."
     },
     "status": {
-      "auth_required": "Sign-in required",
-      "connected": "Connected",
-      "connecting": "Connecting",
-      "disconnected": "Disconnected",
-      "error": "Error",
-      "quarantined": "Quarantined"
+      "auth_required": "Login necessário",
+      "connected": "Conectado",
+      "connecting": "Conectando",
+      "disconnected": "Desconectado",
+      "error": "Erro",
+      "quarantined": "Em quarentena"
     },
     "title": "Apps",
-    "toolCount": "{{count}} tools",
-    "toolCount_one": "{{count}} tool",
+    "toolCount": "{{count}} ferramentas",
+    "toolCount_one": "{{count}} ferramenta",
     "tools": {
       "effect": {
-        "destructive": "can delete or send",
-        "write": "changes data"
+        "destructive": "pode apagar ou enviar",
+        "write": "altera dados"
       },
-      "label": "Tools bots may use",
-      "restricted": "Some tools are limited by a custom allow-list; edit it in the server settings."
+      "label": "Ferramentas que os bots podem usar",
+      "restricted": "Algumas ferramentas são limitadas por uma lista de permissões personalizada; edite nas configurações do servidor."
     },
     "trust": {
-      "badgeAsks": "Always asks",
-      "badgeTrusted": "Labels trusted",
-      "explain": "A server labels each tool as read-only or not. If you answer No, every action asks first. If you answer Yes, only tools it marks read-only run without asking; anything that changes or deletes still asks. You can change this later in the app's settings.",
-      "learn": "Learn more",
-      "no": "No, ask me for every action",
-      "question": "Do you trust this server to describe its own tools honestly?",
-      "savedNo": "{{name}}: every action asks again.",
-      "savedYes": "{{name}}: its read-only tools now run without asking.",
-      "yes": "Yes, let its read-only tools run without asking"
+      "badgeAsks": "Sempre pergunta",
+      "badgeTrusted": "Rótulos confiáveis",
+      "explain": "Um servidor rotula cada ferramenta como somente leitura ou não. Se você responder Não, toda ação pede confirmação. Se responder Sim, só as ferramentas marcadas como somente leitura rodam sem perguntar; qualquer coisa que mude ou apague ainda pede. Você pode mudar depois nas configurações do app.",
+      "learn": "Saiba mais",
+      "no": "Não, pergunte para cada ação",
+      "question": "Você confia que este servidor descreve suas próprias ferramentas com honestidade?",
+      "savedNo": "{{name}}: toda ação pergunta de novo.",
+      "savedYes": "{{name}}: as ferramentas somente leitura agora rodam sem perguntar.",
+      "yes": "Sim, deixe as ferramentas somente leitura rodarem sem perguntar"
     }
   },
   "audit": {
@@ -2664,129 +2664,129 @@
   },
   "errors": {
     "cliNotInstalled": {
-      "hint": "Install or update it in Settings, AI, then try again.",
-      "title": "That coding tool is not installed or needs an update"
+      "hint": "Instale ou atualize em Configurações → IA e tente de novo.",
+      "title": "Essa ferramenta de código não está instalada ou precisa de atualização"
     },
     "cliQuota": {
-      "hint": "Wait until it resets or pick another model.",
-      "title": "That subscription has reached its usage limit"
+      "hint": "Espere reiniciar ou escolha outro modelo.",
+      "title": "Essa assinatura atingiu o limite de uso"
     },
     "cliSignedOut": {
-      "hint": "Sign in to it in Settings, AI, then try again.",
-      "title": "You are signed out of that coding tool"
+      "hint": "Entre nele em Configurações → IA e tente de novo.",
+      "title": "Você saiu dessa ferramenta de código"
     },
     "codes": {
       "admin_rate_limit": {
-        "hint": "Wait a minute and try again.",
-        "title": "Too many administration changes"
+        "hint": "Espere um minuto e tente de novo.",
+        "title": "Muitas alterações administrativas"
       },
       "approval_once_only": {
-        "hint": "Allow it for this step only, or deny it.",
-        "title": "This approval can only be given once"
+        "hint": "Permita só para esta etapa ou negue.",
+        "title": "Esta aprovação só pode ser dada uma vez"
       },
       "attachment_too_large": {
-        "hint": "Attach a smaller file (15 MB at most, images 5 MB).",
-        "title": "That file is too large"
+        "hint": "Anexe um arquivo menor (no máximo 15 MB; imagens, 5 MB).",
+        "title": "Esse arquivo é grande demais"
       },
       "bad_composio_request": {
-        "hint": "Check the app and the values you entered, then try again.",
-        "title": "Composio did not understand the request"
+        "hint": "Confira o app e os valores digitados e tente de novo.",
+        "title": "O Composio não entendeu a solicitação"
       },
       "bad_email_config": {
-        "hint": "Check the address, server and password, then save again.",
-        "title": "The email settings are not valid"
+        "hint": "Confira o endereço, o servidor e a senha e salve de novo.",
+        "title": "As configurações de e-mail não são válidas"
       },
       "bad_engine": {
-        "hint": "Pick one of the options in the list and save again.",
-        "title": "That engine setting is not valid"
+        "hint": "Escolha uma das opções da lista e salve de novo.",
+        "title": "Essa configuração do motor não é válida"
       },
       "bad_mcp_config": {
-        "hint": "Check the command or address and try again.",
-        "title": "The server settings are not valid"
+        "hint": "Confira o comando ou o endereço e tente de novo.",
+        "title": "As configurações do servidor não são válidas"
       },
       "bad_profile": {
-        "hint": "Check the highlighted fields and save again.",
-        "title": "The bot's settings are not valid"
+        "hint": "Confira os campos destacados e salve de novo.",
+        "title": "As configurações do bot não são válidas"
       },
       "bad_request": {
-        "hint": "Check what you entered and try again.",
-        "title": "That did not go through"
+        "hint": "Confira o que você digitou e tente de novo.",
+        "title": "Isso não foi concluído"
       },
       "bad_schedule": {
-        "hint": "Check the time or repeat rule and try again.",
-        "title": "That schedule is not valid"
+        "hint": "Confira o horário ou a regra de repetição e tente de novo.",
+        "title": "Esse agendamento não é válido"
       },
       "bad_voice_config": {
-        "hint": "Check the transcription service address, model and key in Settings, then try again.",
-        "title": "Dictation settings were not accepted"
+        "hint": "Confira em Configurações o endereço, o modelo e a chave do serviço de transcrição e tente de novo.",
+        "title": "As configurações de ditado não foram aceitas"
       },
       "bad_web_config": {
-        "hint": "Check the key or address and save again.",
-        "title": "The web search settings are not valid"
+        "hint": "Confira a chave ou o endereço e salve de novo.",
+        "title": "As configurações de busca na web não são válidas"
       },
       "bot_limit_exhausted": {
-        "hint": "It has used 100% of a warning level. Runs continue until the stop level.",
-        "title": "This bot used all of a limit you set"
+        "hint": "Usou 100% de um nível de aviso. As execuções continuam até o nível de parada.",
+        "title": "Este bot usou todo o limite que você definiu"
       },
       "bot_limit_reached": {
-        "hint": "The model was not called. Raise the limit in the bot settings, wait for it to reset, or leave the run stopped.",
+        "hint": "O modelo não foi chamado. Aumente o limite nas configurações do bot, espere ele reiniciar ou deixe a execução parada.",
         "title": "Bot limit reached"
       },
       "bot_limit_warning": {
-        "hint": "It has used 80% of a spending limit. Check the limits in the bot settings.",
-        "title": "This bot is close to its limit"
+        "hint": "Usou 80% de um limite de gasto. Confira os limites nas configurações do bot.",
+        "title": "Este bot está perto do limite"
       },
       "browser_profile_error": {
         "hint": "Termine primeiro o login manual, depois atualize e tente de novo. O login manual precisa de uma tela de desktop no computador do bot. Se ainda falhar, veja os detalhes.",
         "title": "Não foi possível atualizar o perfil do navegador"
       },
       "busy": {
-        "hint": "Wait a moment and try again.",
-        "title": "Praxi is busy with something else"
+        "hint": "Espere um momento e tente de novo.",
+        "title": "O Praxi está ocupado com outra coisa"
       },
       "component_conflict": {
-        "hint": "It is already installed or being installed, or no installer is available on this computer.",
-        "title": "Nothing to install right now"
+        "hint": "Já está instalado ou em instalação, ou não há instalador disponível neste computador.",
+        "title": "Nada para instalar agora"
       },
       "composio_error": {
-        "hint": "Try again in a moment. If it keeps failing, reconnect the app.",
-        "title": "Composio could not finish that"
+        "hint": "Tente de novo em instantes. Se continuar falhando, reconecte o app.",
+        "title": "O Composio não conseguiu concluir isso"
       },
       "composio_login_expired": {
         "hint": "Abre Apps e carrega em Entrar no Composio novamente. Basta um clique no navegador.",
         "title": "O Composio já não aceita o teu login"
       },
       "composio_not_configured": {
-        "hint": "Add your Composio key in Apps, then try again.",
-        "title": "Composio is not set up yet"
+        "hint": "Adicione sua chave Composio em Apps e tente de novo.",
+        "title": "O Composio ainda não foi configurado"
       },
       "composio_rate_limited": {
-        "hint": "Wait a minute and try again.",
-        "title": "Composio is asking you to slow down"
+        "hint": "Espere um minuto e tente de novo.",
+        "title": "O Composio está pedindo para você diminuir o ritmo"
       },
       "conflict": {
-        "hint": "Reload to see the latest version, then try again.",
-        "title": "Someone changed this at the same time"
+        "hint": "Recarregue para ver a versão mais recente e tente de novo.",
+        "title": "Alguém mudou isto ao mesmo tempo"
       },
       "could_not_verify": {
-        "hint": "They may have changed since the bot touched them. Look at them before restoring.",
-        "title": "Some files could not be checked"
+        "hint": "Eles podem ter mudado desde que o bot os tocou. Veja antes de restaurar.",
+        "title": "Alguns arquivos não puderam ser verificados"
       },
       "disabled": {
-        "hint": "Turn it on in Settings, then try again.",
-        "title": "This is switched off"
+        "hint": "Ligue em Configurações e tente de novo.",
+        "title": "Isto está desligado"
       },
       "email_provider_error": {
-        "hint": "Check the account and password, then try again.",
-        "title": "Your email provider refused the request"
+        "hint": "Confira a conta e a senha e tente de novo.",
+        "title": "Seu provedor de e-mail recusou a solicitação"
       },
       "engine_owner_only": {
-        "hint": "Use the app on the computer that runs the bot.",
-        "title": "Only the owner can change this"
+        "hint": "Use o app no computador onde o bot roda.",
+        "title": "Só o dono pode mudar isto"
       },
       "forbidden": {
-        "hint": "This action is only available on the computer that runs the bot.",
-        "title": "You are not allowed to do that here"
+        "hint": "Esta ação só está disponível no computador onde o bot roda.",
+        "title": "Você não tem permissão para fazer isso aqui"
       },
       "handover_gone": {
         "hint": "Ela foi respondida, cancelada ou expirou. Peça ao bot para tentar de novo, se ainda for necessário.",
@@ -2797,28 +2797,28 @@
         "title": "A página ainda não pode aceitar isso"
       },
       "host_admin_forbidden": {
-        "hint": "Only the owner's paired desktop can change the server's setup.",
-        "title": "This computer may not manage that server"
+        "hint": "Só o desktop pareado do dono pode mudar a configuração do servidor.",
+        "title": "Este computador não pode gerenciar esse servidor"
       },
       "host_admin_required": {
-        "hint": "Run the command shown below on the server once, then try again.",
-        "title": "Confirm this computer on the server first"
+        "hint": "Execute uma vez no servidor o comando mostrado abaixo e tente de novo.",
+        "title": "Confirme este computador no servidor primeiro"
       },
       "host_link_failed": {
-        "hint": "Check that it is on and online, then try again.",
-        "title": "Could not reach that computer"
+        "hint": "Confira se ele está ligado e online e tente de novo.",
+        "title": "Não foi possível alcançar esse computador"
       },
       "host_not_permitted": {
         "hint": "The computer is online, but it only allows the terminal for its owner's paired desktop. Pair this computer again from the host, then try again.",
-        "title": "That computer did not allow the terminal"
+        "title": "Esse computador não permitiu o terminal"
       },
       "host_outdated": {
         "hint": "The computer is online, but its Praxi-Bot version does not know the terminal yet. Update the server, then try again.",
         "title": "That computer runs an older Praxi-Bot"
       },
       "host_setup_conflict": {
-        "hint": "Wait for the current setup to finish, then try again.",
-        "title": "That computer is already being set up"
+        "hint": "Espere a configuração atual terminar e tente de novo.",
+        "title": "Esse computador já está sendo configurado"
       },
       "host_terminal_failed": {
         "hint": "O computador está online e respondeu, mas o terminal dele informou um erro. Veja os detalhes abaixo e tente de novo.",
@@ -2826,203 +2826,203 @@
       },
       "host_unreachable": {
         "hint": "Its copy may still be running. Try again, or confirm to bring the schedule back anyway.",
-        "title": "The server did not answer"
+        "title": "O servidor não respondeu"
       },
       "input_busy": {
-        "hint": "Wait until they are done, or take over from the live view.",
-        "title": "Someone else is already controlling the screen"
+        "hint": "Espere terminarem ou assuma pela visualização ao vivo.",
+        "title": "Outra pessoa já está controlando a tela"
       },
       "input_rate_limited": {
-        "hint": "Slow down a little and try again.",
-        "title": "Too many keystrokes at once"
+        "hint": "Diminua um pouco o ritmo e tente de novo.",
+        "title": "Muitas teclas pressionadas de uma vez"
       },
       "install_copy_only": {
-        "hint": "Use the command shown or the official page.",
+        "hint": "Use o comando mostrado ou a página oficial.",
         "title": "This CLI cannot be installed on the server automatically"
       },
       "internal": {
-        "hint": "Try again. If it keeps happening, copy the details and report it.",
-        "title": "Something went wrong inside Praxi"
+        "hint": "Tente de novo. Se continuar acontecendo, copie os detalhes e informe.",
+        "title": "Algo deu errado dentro do Praxi"
       },
       "invalid_mcp_grant": {
-        "hint": "Open the bot's apps and grant access again.",
-        "title": "That app access is not valid"
+        "hint": "Abra os apps do bot e conceda acesso de novo.",
+        "title": "Esse acesso ao app não é válido"
       },
       "invalid_signature": {
-        "hint": "Check the secret code you set up for this trigger and try again.",
-        "title": "The request could not be verified"
+        "hint": "Confira o código secreto configurado para este gatilho e tente de novo.",
+        "title": "Não foi possível verificar a solicitação"
       },
       "invalid_skill": {
-        "hint": "Check the skill's files and try again.",
-        "title": "This skill is not valid"
+        "hint": "Confira os arquivos da skill e tente de novo.",
+        "title": "Esta skill não é válida"
       },
       "invalid_skill_name": {
-        "hint": "Use letters, numbers and dashes only.",
-        "title": "That skill name is not allowed"
+        "hint": "Use só letras, números e hífens.",
+        "title": "Esse nome de skill não é permitido"
       },
       "invite_rate_limit": {
-        "hint": "Wait a few minutes and try again.",
-        "title": "Too many invitations"
+        "hint": "Espere alguns minutos e tente de novo.",
+        "title": "Muitos convites"
       },
       "knowledge_busy": {
-        "hint": "It is still reading your files. Try again in a moment.",
-        "title": "The knowledge base is busy"
+        "hint": "Ainda está lendo seus arquivos. Tente de novo em instantes.",
+        "title": "A base de conhecimento está ocupada"
       },
       "live_voice_not_configured": {
-        "hint": "Add a Gemini key in Settings → General → Voice dictation, then press Talk again.",
-        "title": "Live voice needs a Gemini key"
+        "hint": "Adicione uma chave Gemini em Configurações → Geral → Ditado por voz e pressione Falar de novo.",
+        "title": "Voz ao vivo precisa de uma chave Gemini"
       },
       "login_busy": {
-        "hint": "Finish or cancel it, then try again.",
-        "title": "Another sign-in is running on the server"
+        "hint": "Termine ou cancele e tente de novo.",
+        "title": "Há outro login em andamento no servidor"
       },
       "login_files_changed": {
-        "hint": "Reinstall it on the server (Install on server), then sign in.",
-        "title": "The engine's files changed since it was installed"
+        "hint": "Reinstale no servidor (Instalar no servidor) e entre depois.",
+        "title": "Os arquivos do motor mudaram desde a instalação"
       },
       "login_forbidden": {
-        "hint": "Start your own sign-in.",
-        "title": "This sign-in belongs to another desktop"
+        "hint": "Comece seu próprio login.",
+        "title": "Este login pertence a outro desktop"
       },
       "login_manual": {
-        "hint": "Run its login command once on the server (shown in the sign-in window).",
-        "title": "This engine cannot be signed in from here"
+        "hint": "Execute uma vez o comando de login no servidor (mostrado na janela de login).",
+        "title": "Não é possível entrar neste motor daqui"
       },
       "login_stale": {
-        "hint": "Close this window and start the sign-in again.",
-        "title": "This sign-in was replaced by a newer one"
+        "hint": "Feche esta janela e comece o login de novo.",
+        "title": "Este login foi substituído por um mais recente"
       },
       "login_untrusted_location": {
-        "hint": "Reinstall it with Install on server, or sign in over SSH.",
-        "title": "Praxi did not install this engine"
+        "hint": "Reinstale com Instalar no servidor ou entre por SSH.",
+        "title": "O Praxi não instalou este motor"
       },
       "mcp_approval_timeout": {
-        "hint": "Ask again and answer the approval card.",
-        "title": "The approval was not answered in time"
+        "hint": "Pergunte de novo e responda ao cartão de aprovação.",
+        "title": "A aprovação não foi respondida a tempo"
       },
       "mcp_rate_limit": {
-        "hint": "Wait a moment and try again.",
-        "title": "That app is being asked too often"
+        "hint": "Espere um momento e tente de novo.",
+        "title": "Esse app está sendo solicitado com muita frequência"
       },
       "mcp_tool_changed_again": {
-        "hint": "Reload the card and read the new wording before you decide. Nothing was approved.",
-        "title": "The app changed this tool again"
+        "hint": "Recarregue o cartão e leia o novo texto antes de decidir. Nada foi aprovado.",
+        "title": "O app mudou esta ferramenta de novo"
       },
       "memory_owner_only": {
-        "hint": "Change a bot's memory settings in the app on the computer that runs the bot.",
-        "title": "Only the owner can change this"
+        "hint": "Altere as configurações de memória do bot no app do computador onde ele roda.",
+        "title": "Só o dono pode mudar isto"
       },
       "message_not_editable": {
-        "hint": "Only your own latest message can be edited or regenerated, and only once the bot has finished.",
-        "title": "This message can't be edited"
+        "hint": "Só sua própria mensagem mais recente pode ser editada ou regenerada, e só depois que o bot terminar.",
+        "title": "Esta mensagem não pode ser editada"
       },
       "message_not_last": {
-        "hint": "The chat has moved on. Reload it, then edit or regenerate the newest message.",
-        "title": "This is no longer the last message"
+        "hint": "A conversa avançou. Recarregue e edite ou regenere a mensagem mais recente.",
+        "title": "Esta não é mais a última mensagem"
       },
       "modified_since": {
-        "hint": "Restoring would overwrite your newer changes. Review them first.",
-        "title": "Some files changed after the bot touched them"
+        "hint": "Restaurar sobrescreveria suas alterações mais recentes. Revise-as primeiro.",
+        "title": "Alguns arquivos mudaram depois que o bot os tocou"
       },
       "not_found": {
-        "hint": "It may have been deleted. Go back and pick another.",
-        "title": "That no longer exists"
+        "hint": "Pode ter sido excluído. Volte e escolha outro.",
+        "title": "Isso não existe mais"
       },
       "not_installed": {
-        "hint": "Install it on the server first, then sign in.",
-        "title": "Not installed on the server yet"
+        "hint": "Instale-o no servidor primeiro e entre depois.",
+        "title": "Ainda não instalado no servidor"
       },
       "owner_key_required": {
-        "hint": "Use the Praxi desktop app on this computer to allow it for the chat.",
-        "title": "Only the owner can give this permission"
+        "hint": "Use o app desktop do Praxi neste computador para permitir no chat.",
+        "title": "Só o dono pode dar esta permissão"
       },
       "payload_too_large": {
-        "hint": "Use a smaller file or fewer items.",
-        "title": "That is too large"
+        "hint": "Use um arquivo menor ou menos itens.",
+        "title": "Isso é grande demais"
       },
       "precondition_required": {
-        "hint": "Reload it to get the latest version, then make your change again.",
-        "title": "This page is out of date"
+        "hint": "Recarregue para pegar a versão mais recente e faça a alteração de novo.",
+        "title": "Esta página está desatualizada"
       },
       "prerequisite_missing": {
-        "hint": "Install Node.js on the server first, then try again.",
-        "title": "The server is missing a required component"
+        "hint": "Instale o Node.js no servidor primeiro e tente de novo.",
+        "title": "Falta um componente obrigatório no servidor"
       },
       "provider_endpoint": {
         "hint": "Open Settings → AI and check the web address you typed for this provider. Copy it again from the provider's website.",
-        "title": "That web address does not work"
+        "title": "Esse endereço web não funciona"
       },
       "provider_model": {
         "hint": "Open Settings → AI and pick another model from the list. Choose one your account can use.",
         "title": "The provider could not find the configured model"
       },
       "reload_failed": {
-        "hint": "Check them for mistakes, or restart the local service.",
-        "title": "The new settings could not be loaded"
+        "hint": "Procure erros neles ou reinicie o serviço local.",
+        "title": "Não foi possível carregar as novas configurações"
       },
       "repair_failed": {
-        "hint": "Open Diagnostics for the next step, or restart Praxi.",
-        "title": "The automatic fix did not work"
+        "hint": "Abra Diagnóstico para o próximo passo ou reinicie o Praxi.",
+        "title": "A correção automática não funcionou"
       },
       "restore_in_progress": {
-        "hint": "Wait for it to finish.",
-        "title": "A restore is already running"
+        "hint": "Espere terminar.",
+        "title": "Já há uma restauração em andamento"
       },
       "resync_required": {
-        "hint": "Reopen the live view to continue.",
-        "title": "The live view lost track of the screen"
+        "hint": "Reabra a visualização ao vivo para continuar.",
+        "title": "A visualização ao vivo perdeu a tela"
       },
       "run_files_in_use": {
-        "hint": "Wait for the bot to finish, then try again.",
-        "title": "Those files are in use right now"
+        "hint": "Espere o bot terminar e tente de novo.",
+        "title": "Esses arquivos estão em uso agora"
       },
       "schedule_moved": {
-        "hint": "It runs there and is frozen on this computer. Use Bring back to this computer on its row.",
-        "title": "That schedule moved to a server"
+        "hint": "Roda lá e está congelado neste computador. Use Trazer de volta para este computador na linha dele.",
+        "title": "Esse agendamento foi movido para um servidor"
       },
       "schedule_retry_limited": {
-        "hint": "Wait a moment before retrying this run again. Retries of the same run are spaced at least 30 seconds apart.",
-        "title": "Retried too quickly"
+        "hint": "Espere um momento antes de tentar esta execução de novo. As novas tentativas da mesma execução são espaçadas em pelo menos 30 segundos.",
+        "title": "Tentou de novo rápido demais"
       },
       "secret_request_exists": {
-        "hint": "Ask the bot to replace it explicitly, or pick another name. Nothing was changed.",
-        "title": "This name is already taken"
+        "hint": "Peça ao bot para substituí-lo explicitamente ou escolha outro nome. Nada foi alterado.",
+        "title": "Este nome já está em uso"
       },
       "secret_request_gone": {
-        "hint": "It was answered, cancelled or timed out. Ask the bot to request it again if it is still needed.",
-        "title": "That request is no longer open"
+        "hint": "Foi respondida, cancelada ou expirou. Peça ao bot para solicitar de novo se ainda for preciso.",
+        "title": "Essa solicitação não está mais aberta"
       },
       "secret_store_failed": {
-        "hint": "Try again. If it keeps failing, check the server's disk and its secret store.",
-        "title": "The server could not save the key"
+        "hint": "Tente de novo. Se continuar falhando, confira o disco do servidor e o cofre secreto.",
+        "title": "O servidor não conseguiu salvar a chave"
       },
       "secrets_unavailable": {
-        "hint": "Follow the setup note shown below on the server, then try again.",
-        "title": "The server cannot store keys yet"
+        "hint": "Siga a nota de configuração mostrada abaixo no servidor e tente de novo.",
+        "title": "O servidor ainda não pode guardar chaves"
       },
       "session_expired": {
-        "hint": "Open the live view again.",
-        "title": "The live view session ended"
+        "hint": "Abra a visualização ao vivo de novo.",
+        "title": "A sessão de visualização ao vivo terminou"
       },
       "setup_required": {
-        "hint": "Connect a model in Settings, then try again.",
-        "title": "Praxi needs a brain first"
+        "hint": "Conecte um modelo em Configurações e tente de novo.",
+        "title": "O Praxi precisa de um modelo primeiro"
       },
       "skill_access_not_accepted": {
-        "hint": "Review what is new, tick the box and try again.",
-        "title": "This update asks for more than before"
+        "hint": "Revise o que é novo, marque a caixa e tente de novo.",
+        "title": "Esta atualização pede mais do que antes"
       },
       "skill_changed": {
-        "hint": "Review it again before you add the skill.",
-        "title": "The repository changed since the preview"
+        "hint": "Revise de novo antes de adicionar a skill.",
+        "title": "O repositório mudou desde a prévia"
       },
       "skill_conflict": {
-        "hint": "Pick another name or replace the old one.",
-        "title": "A skill with that name already exists"
+        "hint": "Escolha outro nome ou substitua o antigo.",
+        "title": "Já existe uma skill com esse nome"
       },
       "skill_contains_secret": {
-        "hint": "Remove the secret from its files, then add it again.",
-        "title": "The skill seems to contain a password or key"
+        "hint": "Remova o segredo dos arquivos e adicione de novo.",
+        "title": "A skill parece conter uma senha ou chave"
       },
       "skill_draft_ack_required": {
         "hint": "Esta skill vem de uma tarefa que leu conteúdo externo, ou a verificação encontrou avisos. Marque a caixa para confirmar e salve de novo.",
@@ -3041,113 +3041,113 @@
         "title": "Nada para guardar"
       },
       "skill_index_invalid": {
-        "hint": "Check the address, or go back to the list that comes with Praxi.",
-        "title": "That skill list is not valid"
+        "hint": "Confira o endereço ou volte à lista que vem com o Praxi.",
+        "title": "Essa lista de skills não é válida"
       },
       "skill_not_found": {
-        "hint": "Reload the list.",
-        "title": "That skill no longer exists"
+        "hint": "Recarregue a lista.",
+        "title": "Essa skill não existe mais"
       },
       "skill_risk_not_accepted": {
-        "hint": "Read the findings, tick the box and try again.",
-        "title": "This skill needs your explicit okay"
+        "hint": "Leia os achados, marque a caixa e tente de novo.",
+        "title": "Esta skill precisa da sua autorização explícita"
       },
       "skill_source_unreachable": {
-        "hint": "Check the address and your connection, then try again.",
-        "title": "The repository could not be reached"
+        "hint": "Confira o endereço e sua conexão e tente de novo.",
+        "title": "Não foi possível alcançar o repositório"
       },
       "skill_storage": {
-        "hint": "Check that the disk has space, then try again.",
-        "title": "The skill could not be saved"
+        "hint": "Confira se há espaço no disco e tente de novo.",
+        "title": "Não foi possível salvar a skill"
       },
       "skill_too_large": {
-        "hint": "Remove big files from it and try again.",
-        "title": "That skill is too large"
+        "hint": "Remova arquivos grandes da pasta e tente de novo.",
+        "title": "Essa skill é grande demais"
       },
       "spend_limit_reached": {
-        "hint": "The model was not called. Raise or remove the limit on the Usage page, then run again.",
-        "title": "Monthly spending limit reached"
+        "hint": "O modelo não foi chamado. Aumente ou remova o limite em Uso e execute de novo.",
+        "title": "Limite mensal de gasto atingido"
       },
       "spend_limit_unreadable": {
-        "hint": "The saved monthly limit could not be read, so paid model calls are blocked. Set the limit again on the Usage page.",
+        "hint": "Não foi possível ler o limite mensal salvo, então chamadas pagas ao modelo estão bloqueadas. Defina o limite de novo em Uso.",
         "title": "Spending limit unreadable"
       },
       "starting": {
-        "hint": "The app is still starting up. Try again in a few seconds.",
-        "title": "Still starting"
+        "hint": "O app ainda está iniciando. Tente de novo em alguns segundos.",
+        "title": "Ainda iniciando"
       },
       "terminal_busy": {
-        "hint": "Close another terminal on the server, then try again.",
-        "title": "All terminals on the server are in use"
+        "hint": "Feche outro terminal no servidor e tente de novo.",
+        "title": "Todos os terminais do servidor estão em uso"
       },
       "terminal_gone": {
-        "hint": "Open the terminal again.",
-        "title": "The terminal session ended"
+        "hint": "Abra o terminal de novo.",
+        "title": "A sessão do terminal terminou"
       },
       "terminal_start_failed": {
-        "hint": "The server could not start a shell. Try again in a moment.",
-        "title": "The terminal could not start"
+        "hint": "O servidor não conseguiu iniciar um shell. Tente de novo em instantes.",
+        "title": "Não foi possível iniciar o terminal"
       },
       "terminal_unsupported": {
-        "hint": "Only a Linux server can open a terminal here.",
-        "title": "The terminal needs a Linux server"
+        "hint": "Só um servidor Linux pode abrir um terminal aqui.",
+        "title": "O terminal precisa de um servidor Linux"
       },
       "too_many_requests": {
-        "hint": "Wait a moment and try again.",
-        "title": "Too many requests"
+        "hint": "Espere um momento e tente de novo.",
+        "title": "Muitas solicitações"
       },
       "too_many_skills": {
-        "hint": "Remove one you no longer use.",
-        "title": "This bot has too many skills"
+        "hint": "Remova um que você não usa mais.",
+        "title": "Este bot tem muitas skills"
       },
       "too_many_streams": {
-        "hint": "Close one and try again.",
-        "title": "Too many live views are open"
+        "hint": "Feche um e tente de novo.",
+        "title": "Muitas visualizações ao vivo estão abertas"
       },
       "unauthorized": {
-        "hint": "Restart the local service. If that does not help, restart Praxi.",
-        "title": "Praxi could not confirm it is you"
+        "hint": "Reinicie o serviço local. Se não ajudar, reinicie o Praxi.",
+        "title": "O Praxi não conseguiu confirmar que é você"
       },
       "unavailable": {
-        "hint": "Try again in a moment.",
-        "title": "That is not available right now"
+        "hint": "Tente de novo em instantes.",
+        "title": "Isso não está disponível agora"
       },
       "unsupported_attachment": {
-        "hint": "Use an image, PDF, Word, Excel, PowerPoint or a text file.",
-        "title": "That file cannot be attached"
+        "hint": "Use uma imagem, PDF, Word, Excel, PowerPoint ou um arquivo de texto.",
+        "title": "Não é possível anexar esse arquivo"
       },
       "unsupported_media_type": {
-        "hint": "Try another file.",
-        "title": "That file type is not supported"
+        "hint": "Tente outro arquivo.",
+        "title": "Esse tipo de arquivo não é suportado"
       },
       "version_conflict": {
-        "hint": "Reload to see the latest version, then make your change again.",
-        "title": "This was changed somewhere else"
+        "hint": "Recarregue para ver a versão mais recente e faça a alteração de novo.",
+        "title": "Isto foi mudado em outro lugar"
       },
       "view_media_type": {
-        "hint": "Update Praxi, then open the live view again.",
-        "title": "The live view could not start"
+        "hint": "Atualize o Praxi e abra a visualização ao vivo de novo.",
+        "title": "Não foi possível iniciar a visualização ao vivo"
       },
       "view_quota": {
-        "hint": "Close one and try again.",
-        "title": "Too many live views are open"
+        "hint": "Feche um e tente de novo.",
+        "title": "Muitas visualizações ao vivo estão abertas"
       },
       "voice_not_configured": {
-        "hint": "Add a transcription service in Settings to dictate messages.",
-        "title": "Dictation is not set up"
+        "hint": "Adicione um serviço de transcrição em Configurações para ditar mensagens.",
+        "title": "O ditado não está configurado"
       },
       "voice_upstream_failed": {
-        "hint": "Your recording was not turned into text. Check the service and your key in Settings, then try again.",
-        "title": "The transcription service did not answer"
+        "hint": "Sua gravação não foi transformada em texto. Confira o serviço e sua chave em Configurações e tente de novo.",
+        "title": "O serviço de transcrição não respondeu"
       }
     },
-    "copied": "Copied",
-    "copy": "Copy details",
+    "copied": "Copiado",
+    "copy": "Copiar detalhes",
     "desktop_only": {
-      "hint": "Open Praxi on this computer and try again.",
-      "title": "This only works in the desktop app"
+      "hint": "Abra o Praxi neste computador e tente de novo.",
+      "title": "Isto só funciona no app desktop"
     },
-    "details": "Details",
+    "details": "Detalhes",
     "emailProvider": {
       "auth": {
         "hint": "Confira se você copiou a chave inteira da sua conta AgentMail e tente de novo.",
@@ -3179,33 +3179,33 @@
       }
     },
     "engineNeedsNative": {
-      "hint": "It works with its own tools. Press Fix to allow that for this bot.",
-      "title": "This model needs your OK first"
+      "hint": "Funciona com as próprias ferramentas. Pressione Corrigir para permitir para este bot.",
+      "title": "Este modelo precisa da sua autorização primeiro"
     },
     "events_disconnected": {
-      "hint": "Praxi is reconnecting. Nothing is lost.",
-      "title": "Live updates were interrupted"
+      "hint": "O Praxi está reconectando. Nada foi perdido.",
+      "title": "As atualizações ao vivo foram interrompidas"
     },
-    "fixEngine": "Fix",
+    "fixEngine": "Corrigir",
     "generic": {
-      "hint": "Try again. If it keeps happening, copy the details and report it.",
-      "title": "Something went wrong"
+      "hint": "Tente de novo. Se continuar acontecendo, copie os detalhes e informe.",
+      "title": "Algo deu errado"
     },
     "hostBusy": {
-      "hint": "Wait a few seconds and try again.",
+      "hint": "Espere alguns segundos e tente de novo.",
       "title": "The host is busy"
     },
     "hostManaged": {
-      "hint": "Change it in Praxi on the computer that runs the bot.",
-      "title": "This is managed on the other computer"
+      "hint": "Altere no Praxi do computador onde o bot roda.",
+      "title": "Isto é gerenciado no outro computador"
     },
     "hostSilent": {
       "hint": "Check that {{name}} is on and connected to the network, then try again.",
       "title": "{{name}} did not answer"
     },
     "http_error": {
-      "hint": "Try again. If it keeps happening, copy the details and report it.",
-      "title": "The service answered with a problem"
+      "hint": "Tente de novo. Se continuar acontecendo, copie os detalhes e informe.",
+      "title": "O serviço respondeu com um problema"
     },
     "localOnly": {
       "hint": "Use Praxi on the host computer itself, or clear it from the administrator desktop.",
@@ -3213,149 +3213,149 @@
     },
     "modelFailed": {
       "hint": "Try again, or pick another model. The details below say what the model reported.",
-      "title": "The model could not answer"
+      "title": "O modelo não conseguiu responder"
     },
     "network": {
-      "hint": "Nothing you typed is lost. Praxi keeps trying; press the button again when the notice at the top is gone.",
+      "hint": "Nada do que você digitou foi perdido. O Praxi continua tentando; pressione o botão de novo quando o aviso no topo desaparecer.",
       "title": "The local service is not answering right now"
     },
     "noInputBackend": {
       "hint": "The host has no keyboard and mouse access for this screen (for example a server without a desktop session). You can watch it, but not take it over.",
-      "title": "This screen cannot be controlled"
+      "title": "Esta tela não pode ser controlada"
     },
-    "openSettings": "Open Settings",
+    "openSettings": "Abrir Configurações",
     "prereq": {
-      "advanced": "Advanced (technical details)",
+      "advanced": "Avançado (detalhes técnicos)",
       "clock_wrong": {
-        "hint": "Secure connections and sign-ins fail when the date is far off. Set the correct date and time in Windows settings, then press Try again.",
-        "title": "The clock of this computer looks wrong"
+        "hint": "Conexões seguras e logins falham quando a data está muito errada. Ajuste a data e a hora nas configurações do Windows e pressione Tentar de novo.",
+        "title": "O relógio deste computador parece errado"
       },
       "data_dir_network": {
-        "hint": "Praxi works best with a folder on this computer. A network drive can be slow or disappear. Consider moving the data folder to a local disk.",
-        "title": "Your data folder is on a network drive"
+        "hint": "O Praxi funciona melhor com uma pasta neste computador. Um drive de rede pode ser lento ou desaparecer. Considere mover a pasta de dados para um disco local.",
+        "title": "Sua pasta de dados está num drive de rede"
       },
       "data_dir_unusable": {
-        "hint": "The folder where Praxi keeps your bots is not writable or is blocked. Open it and check that it exists and your account may change it (also check that the disk is not full or read-only).",
-        "title": "Praxi cannot save to its data folder"
+        "hint": "A pasta onde o Praxi guarda seus bots não é gravável ou está bloqueada. Abra-a e confirme que existe e que sua conta pode alterá-la (verifique também se o disco não está cheio ou somente leitura).",
+        "title": "O Praxi não consegue salvar na pasta de dados"
       },
-      "detailsTitle": "Checked on this computer (personal folder names removed)",
-      "download": "Download WebView2 from Microsoft",
-      "openDataFolder": "Open the data folder",
+      "detailsTitle": "Verificado neste computador (nomes de pastas pessoais removidos)",
+      "download": "Baixe o WebView2 da Microsoft",
+      "openDataFolder": "Abrir a pasta de dados",
       "port_busy": {
-        "hint": "Something else on this computer already uses the address Praxi needs. Close the other program or restart the computer, then press Try again.",
-        "title": "Another program is using Praxi's port"
+        "hint": "Algo mais neste computador já usa o endereço que o Praxi precisa. Feche o outro programa ou reinicie o computador e pressione Tentar de novo.",
+        "title": "Outro programa está usando a porta do Praxi"
       },
       "sidecar_missing": {
-        "hint": "Praxi's service file is missing, often because antivirus software quarantined it. Restore it in your antivirus program (look for \"Praxi\" or \"bot.exe\" in its quarantine) or reinstall Praxi, then press Try again.",
-        "title": "A file Praxi needs is gone"
+        "hint": "O arquivo de serviço do Praxi está faltando, geralmente porque o antivírus o colocou em quarentena. Restaure no antivírus (procure por \"Praxi\" ou \"bot.exe\" na quarentena) ou reinstale o Praxi e pressione Tentar de novo.",
+        "title": "Falta um arquivo que o Praxi precisa"
       },
       "webview2_missing": {
-        "hint": "Praxi needs Microsoft WebView2, a free part of Windows from Microsoft. Download it from the official Microsoft page, install it, then start Praxi again.",
-        "title": "Windows is missing a part Praxi needs to show its window"
+        "hint": "O Praxi precisa do Microsoft WebView2, um componente gratuito do Windows da Microsoft. Baixe na página oficial, instale e inicie o Praxi de novo.",
+        "title": "Falta no Windows um componente que o Praxi precisa para mostrar a janela"
       },
       "webview2_old": {
-        "hint": "Praxi may look wrong or misbehave. Download the current WebView2 from the official Microsoft page and install it.",
-        "title": "Your WebView2 is quite old"
+        "hint": "O Praxi pode aparecer errado ou se comportar mal. Baixe o WebView2 atual na página oficial da Microsoft e instale.",
+        "title": "Seu WebView2 é bem antigo"
       }
     },
-    "reload": "Reload",
-    "restartService": "Restart the local service",
-    "restarting": "Restarting…",
-    "retry": "Try again",
-    "retrying": "Trying again in {{seconds}} s",
+    "reload": "Recarregar",
+    "restartService": "Reiniciar o serviço local",
+    "restarting": "Reiniciando…",
+    "retry": "Tentar de novo",
+    "retrying": "Tentando de novo em {{seconds}} s",
     "safeModeBlocked": {
-      "hint": "Tools, workflows and schedules are switched off while safe mode is on. Restart Praxi normally to use them.",
-      "title": "Safe mode is on"
+      "hint": "Ferramentas, workflows e agendamentos ficam desligados com o modo seguro ativo. Reinicie o Praxi normalmente para usá-los.",
+      "title": "O modo seguro está ligado"
     },
     "screenInputDenied": {
       "hint": "Allow screen control for this computer in Praxi on the host, then try again.",
-      "title": "Screen control is not allowed for this computer"
+      "title": "O controle da tela não é permitido neste computador"
     },
     "screenNoConfirm": {
       "hint": "The screen did not confirm that keys were released, so the pause was kept. Try again; if it keeps failing, restart Praxi on the host.",
-      "title": "The screen did not confirm"
+      "title": "A tela não confirmou"
     },
     "sendFailed": {
-      "hint": "Check the connection and try again.",
-      "title": "Your message was not sent"
+      "hint": "Confira a conexão e tente de novo.",
+      "title": "Sua mensagem não foi enviada"
     },
     "serviceConnection": {
       "hint": "Verifique sua conexão e tente de novo. Antes de repetir uma ação, confira se ela já aconteceu.",
       "title": "Não foi possível acessar este serviço"
     },
     "serviceDown": {
-      "hint": "Restart it. Your bots and chats are safe.",
-      "title": "Praxi's local service stopped"
+      "hint": "Reinicie. Seus bots e conversas estão seguros.",
+      "title": "O serviço local do Praxi parou"
     },
     "serviceStarting": {
-      "hint": "This takes a few seconds. Praxi keeps trying by itself.",
-      "title": "Praxi's local service is starting"
+      "hint": "Isso leva alguns segundos. O Praxi continua tentando sozinho.",
+      "title": "O serviço local do Praxi está iniciando"
     },
     "serviceWrongTarget": {
-      "hint": "Switch back to This computer, or restart the local service.",
+      "hint": "Volte para Este computador ou reinicie o serviço local.",
       "title": "Praxi is pointed at a service that does not answer"
     },
     "startup": {
       "exited": {
-        "hint": "The last lines of its log are below. If this repeats, copy the details and send them.",
-        "title": "Praxi's service stopped right after starting (exit code {{code}})"
+        "hint": "As últimas linhas do log estão abaixo. Se repetir, copie os detalhes e envie.",
+        "title": "O serviço do Praxi parou logo após iniciar (código de saída {{code}})"
       },
       "exitedBadImage": {
-        "hint": "Reinstall Praxi. If it repeats, copy the details and send them.",
-        "title": "Praxi's service file is damaged or does not fit this computer (exit code {{code}})"
+        "hint": "Reinstale o Praxi. Se repetir, copie os detalhes e envie.",
+        "title": "O arquivo de serviço do Praxi está danificado ou não serve para este computador (código de saída {{code}})"
       },
       "exitedCrash": {
-        "hint": "Copy the details below and send them: they name the exit code and the last step it reached.",
-        "title": "Praxi's service crashed while starting (exit code {{code}})"
+        "hint": "Copie os detalhes abaixo e envie: eles indicam o código de saída e a última etapa alcançada.",
+        "title": "O serviço do Praxi falhou ao iniciar (código de saída {{code}})"
       },
       "exitedDll": {
-        "hint": "Install the Microsoft Visual C++ Redistributable (x64) from Microsoft, then try again.",
-        "title": "Praxi's service cannot start: a Windows component is missing (exit code {{code}})"
+        "hint": "Instale o Microsoft Visual C++ Redistributable (x64) da Microsoft e tente de novo.",
+        "title": "O serviço do Praxi não inicia: falta um componente do Windows (código de saída {{code}})"
       },
       "notResponding": {
-        "hint": "It may be slow on this computer. Restart the service; if it repeats, copy the details.",
-        "title": "Praxi's service is running but does not answer"
+        "hint": "Pode estar lento neste computador. Reinicie o serviço; se repetir, copie os detalhes.",
+        "title": "O serviço do Praxi está rodando, mas não responde"
       },
       "portInUse": {
-        "hint": "Close that program or restart the computer, then try again.",
-        "title": "Another program is using the connection Praxi needs ({{port}})"
+        "hint": "Feche esse programa ou reinicie o computador e tente de novo.",
+        "title": "Outro programa está usando a conexão que o Praxi precisa ({{port}})"
       },
       "sidecarBlocked": {
-        "hint": "Antivirus, SmartScreen or a policy refused to run it. Allow bot.exe in Praxi's folder, then try again.",
-        "title": "Windows blocked Praxi's service"
+        "hint": "O antivírus, o SmartScreen ou uma política impediu a execução. Permita bot.exe na pasta do Praxi e tente de novo.",
+        "title": "O Windows bloqueou o serviço do Praxi"
       },
       "sidecarMissing": {
-        "hint": "The file {{file}} was not found. Reinstall Praxi and do not remove files from its folder.",
-        "title": "Praxi's service program is missing"
+        "hint": "O arquivo {{file}} não foi encontrado. Reinstale o Praxi e não remova arquivos da pasta dele.",
+        "title": "Falta o programa de serviço do Praxi"
       },
       "spawnFailed": {
-        "hint": "The details below say why. Try again or restart the service.",
-        "title": "Praxi's service could not be started"
+        "hint": "Os detalhes abaixo dizem o motivo. Tente de novo ou reinicie o serviço.",
+        "title": "Não foi possível iniciar o serviço do Praxi"
       },
       "spawning": {
-        "hint": "Antivirus or SmartScreen may be checking the program. The first start can take a minute.",
-        "title": "Windows is still launching Praxi's service"
+        "hint": "O antivírus ou o SmartScreen pode estar verificando o programa. O primeiro início pode levar um minuto.",
+        "title": "O Windows ainda está iniciando o serviço do Praxi"
       },
       "starting": {
-        "hint": "Praxi keeps waiting; nothing is lost. If this does not change, restart the service.",
-        "title": "Praxi's service is taking longer than usual to start"
+        "hint": "O Praxi continua esperando; nada foi perdido. Se não mudar, reinicie o serviço.",
+        "title": "O serviço do Praxi está demorando mais que o normal para iniciar"
       },
       "unreachable": {
-        "hint": "Another program may be using the connection ({{port}}) Praxi needs. Restart the service.",
-        "title": "Praxi's service answers, but the app does not trust it"
+        "hint": "Outro programa pode estar usando a conexão ({{port}}) que o Praxi precisa. Reinicie o serviço.",
+        "title": "O serviço do Praxi responde, mas o app não confia nele"
       }
     },
     "startupPanel": {
-      "copied": "Copied",
-      "copy": "Copy details",
-      "logTitle": "Last lines of the service log",
-      "openLogs": "Open log folder",
-      "restart": "Restart service",
-      "retry": "Try again",
-      "waited": "Waiting for {{seconds}} s"
+      "copied": "Copiado",
+      "copy": "Copiar detalhes",
+      "logTitle": "Últimas linhas do log do serviço",
+      "openLogs": "Abrir pasta de logs",
+      "restart": "Reiniciar serviço",
+      "retry": "Tentar de novo",
+      "waited": "Aguardando {{seconds}} s"
     },
     "takeoverAlreadyOwned": {
-      "hint": "Wait until that device lets go, or clear its pause first if you are the owner of this computer.",
+      "hint": "Espere que o dispositivo solte, ou remova a pausa primeiro se você for o dono deste computador.",
       "title": "Another device already controls this screen"
     },
     "takeoverRecoveryRequired": {
@@ -3367,48 +3367,48 @@
       "title": "This takeover request clashes with an earlier one"
     },
     "timeout": {
-      "hint": "Check your connection and try again.",
-      "title": "That took too long"
+      "hint": "Confira sua conexão e tente de novo.",
+      "title": "Isso demorou demais"
     },
     "toolDenied": {
-      "hint": "Ask again and choose Allow when the card appears.",
-      "title": "You did not allow that step"
+      "hint": "Pergunte de novo e escolha Permitir quando o cartão aparecer.",
+      "title": "Você não permitiu essa etapa"
     },
     "toolFailed": {
-      "hint": "Open Details to see what the tool said, or ask again.",
-      "title": "That step did not work"
+      "hint": "Abra Detalhes para ver o que a ferramenta disse ou pergunte de novo.",
+      "title": "Essa etapa não funcionou"
     },
     "toolMissingProgram": {
-      "hint": "Install {{name}}, then try again.",
-      "title": "{{name}} is not installed"
+      "hint": "Instale {{name}} e tente de novo.",
+      "title": "{{name}} não está instalado"
     },
     "toolNoPermission": {
-      "hint": "The bot may not touch that file or folder. Pick a folder it may use, or fix the folder’s access.",
-      "title": "The computer refused: no permission"
+      "hint": "O bot não pode tocar esse arquivo ou pasta. Escolha uma pasta que ele possa usar ou ajuste o acesso.",
+      "title": "O computador recusou: sem permissão"
     },
     "toolNoSuchTool": {
       "hint": "For files and commands, give the bot a coding engine in its Permissions, or ask for something else.",
-      "title": "This bot has no tool for that"
+      "title": "Este bot não tem ferramenta para isso"
     },
     "toolNotFound": {
-      "hint": "Ask again and say its name or location.",
-      "title": "The bot could not find the file or program"
+      "hint": "Pergunte de novo e diga o nome ou o local.",
+      "title": "O bot não encontrou o arquivo ou programa"
     },
     "toolScreenControl": {
-      "hint": "You are controlling it right now. Hand control back, then ask again.",
-      "title": "The bot could not look at the screen"
+      "hint": "Você está controlando agora. Devolva o controle e pergunte de novo.",
+      "title": "O bot não conseguiu ver a tela"
     },
     "toolSearchDown": {
-      "hint": "Add a free search key in Settings, then try again. Reading a page you name still works.",
-      "title": "Web search is not set up or is blocked"
+      "hint": "Adicione uma chave de busca gratuita em Configurações e tente de novo. Ler uma página que você indicou ainda funciona.",
+      "title": "A busca na web não está configurada ou está bloqueada"
     },
     "toolTargetOffline": {
-      "hint": "It is off or not connected. Turn it on and try again.",
-      "title": "The bot could not reach the target computer"
+      "hint": "Está desligado ou não conectado. Ligue-o e tente de novo.",
+      "title": "O bot não conseguiu alcançar o computador de destino"
     },
     "toolWrongMachine": {
-      "hint": "That program or path does not exist on that computer's operating system. The bot should try on its own computer; ask again.",
-      "title": "The bot sent a command to the wrong computer"
+      "hint": "Esse programa ou caminho não existe no sistema operacional daquele computador. O bot deve tentar no próprio computador; pergunte de novo.",
+      "title": "O bot enviou um comando ao computador errado"
     }
   },
   "firstRun": {
@@ -4010,70 +4010,70 @@
   },
   "liveView": {
     "announce": {
-      "connecting": "Connecting to the screen.",
-      "reconnecting": "Connection to the screen lost, reconnecting.",
-      "stalled": "The picture has stopped updating."
+      "connecting": "Conectando à tela.",
+      "reconnecting": "Conexão com a tela perdida, reconectando.",
+      "stalled": "A imagem parou de atualizar."
     },
-    "approvalsWaiting": "{{count}} item(s) are waiting for your decision. Decide below or in the chat.",
-    "backToChat": "Back",
-    "captureTab": "Tab key capture",
+    "approvalsWaiting": "{{count}} item(ns) aguardando sua decisão. Decida abaixo ou no chat.",
+    "backToChat": "Voltar",
+    "captureTab": "Captura da tecla Tab",
     "chat": {
       "button": "Chat",
-      "close": "Close chat",
-      "collapse": "Collapse chat",
-      "expand": "Expand chat",
-      "replying": "Bot is replying…",
-      "title": "Chat with bot",
-      "working": "Bot is working…"
+      "close": "Fechar chat",
+      "collapse": "Recolher chat",
+      "expand": "Expandir chat",
+      "replying": "O bot está respondendo…",
+      "title": "Conversar com o bot",
+      "working": "O bot está trabalhando…"
     },
     "checkingTargets": "Checking for screens…",
-    "clearForeignPause": "Clear {{owner}}'s pause",
-    "clearPauseAction": "Clear pause",
-    "connectionLost": "Connection to the screen lost. Reconnecting…",
-    "dismissKeepsControl": "Closing only hides the viewer: control stays with you. Use “I'm done” or Retry in the panel.",
-    "doneAction": "I'm done",
+    "clearForeignPause": "Remover a pausa de {{owner}}",
+    "clearPauseAction": "Remover pausa",
+    "connectionLost": "Conexão com a tela perdida. Reconectando…",
+    "dismissKeepsControl": "Fechar só esconde o visualizador: o controle continua com você. Use “Pronto” ou Tentar de novo no painel.",
+    "doneAction": "Pronto",
     "emergencyStop": "Stop bots",
     "errors": {
       "generic": "The request failed. Check the connection and try again.",
-      "network": "The connection to the screen was interrupted. Check your network and try again.",
-      "pause_changed": "The control state changed. Check the screen and try again.",
-      "recover_failed": "Could not recover control. Try again.",
-      "release_failed": "Could not hand control back. The bot stays paused; try “I'm done” again.",
-      "release_interrupted": "The takeover was interrupted before hand-back finished. Clear the pause to let the bot continue, or reacquire control.",
+      "network": "A conexão com a tela foi interrompida. Confira sua rede e tente de novo.",
+      "pause_changed": "O estado de controle mudou. Confira a tela e tente de novo.",
+      "recover_failed": "Não foi possível recuperar o controle. Tente de novo.",
+      "release_failed": "Não foi possível devolver o controle. O bot continua pausado; tente “Pronto” de novo.",
+      "release_interrupted": "A assumção foi interrompida antes da devolução. Remova a pausa para o bot continuar ou recupere o controle.",
       "release_unconfirmed": "The background service still reports your takeover as active. Try “I'm done” again.",
-      "server_restarting": "The server may be restarting. Try again when it comes back online.",
-      "takeover_failed": "Could not take control. Try again.",
+      "server_restarting": "O servidor pode estar reiniciando. Tente de novo quando voltar.",
+      "takeover_failed": "Não foi possível assumir o controle. Tente de novo.",
       "timeout": "A tela não iniciou a tempo.",
       "too_many_streams": "This connection has too many open streams. Close another stream and try again.",
-      "unauthorized": "Your session is no longer authorized. Reconnect to this computer.",
-      "view_quota": "The server has too many screen sessions. Close an unused viewer or try again in a moment."
+      "unauthorized": "Sua sessão não está mais autorizada. Reconecte a este computador.",
+      "view_quota": "O servidor tem muitas sessões de tela. Feche um visualizador sem uso ou tente de novo em instantes."
     },
-    "expand": "Open large viewer",
-    "focusTrapHint": "Keyboard goes to the screen. Shift+Esc to leave.",
-    "globalPauseNotice": "Taking control or pausing applies globally across all bots.",
+    "expand": "Abrir visualizador grande",
+    "focusTrapHint": "O teclado vai para a tela. Shift+Esc para sair.",
+    "globalPauseNotice": "Assumir o controle ou pausar vale para todos os bots.",
     "handBackAction": "Hand back",
-    "infoPanel": "Bot info",
-    "interactive": "Interactive",
+    "infoPanel": "Info do bot",
+    "interactive": "Interativo",
     "kind": {
-      "browser": "Browser",
+      "browser": "Navegador",
       "desktop": "Desktop"
     },
     "loadingPreview": "Loading the first frame…",
     "noScreen": {
-      "desktop_off": "desktop control is switched off",
-      "no_display": "no display is available",
-      "screen_unavailable": "the screen cannot be opened right now (locked session or missing permission)",
-      "start_failed": "screen capture could not start",
-      "starting": "checking the screen…",
+      "desktop_off": "controle do desktop está desligado",
+      "no_display": "nenhum display disponível",
+      "screen_unavailable": "a tela não pode ser aberta agora (sessão bloqueada ou permissão faltando)",
+      "start_failed": "não foi possível iniciar a captura de tela",
+      "starting": "verificando a tela…",
       "timed_out": "a tela não iniciou a tempo",
-      "unknown": "the screen is not available",
-      "unsupported_platform": "this platform has no screen capture",
-      "wayland": "Wayland sessions are not supported, use an X11 session"
+      "unknown": "a tela não está disponível",
+      "unsupported_platform": "esta plataforma não tem captura de tela",
+      "wayland": "Sessões Wayland não são suportadas, use uma sessão X11"
     },
     "noScreenFix": {
-      "addSession": "The server has no desktop session yet. Add it by running this on the server, then open the screen again:",
+      "addSession": "O servidor ainda não tem sessão de desktop. Adicione executando isto no servidor e abra a tela de novo:",
       "browserOwnWindow": "O navegador próprio do bot roda na sua própria janela. Assim que o bot abrir uma página, ela aparece na lista no topo e você pode assistir por lá.",
-      "generic": "Most often the server has no desktop session yet, its display does not answer, or the screen permission is missing. To add the desktop session run this on the server:",
+      "generic": "Na maioria das vezes o servidor ainda não tem sessão de desktop, o display não responde ou falta a permissão de tela. Para adicionar a sessão de desktop, execute isto no servidor:",
       "localLinux": "Não foi possível abrir a tela deste computador. Confirme que você está numa sessão X11 (Wayland não é compatível) e que a sessão não está bloqueada, e tente de novo.",
       "localMac": "Permita o Praxi em Ajustes do Sistema, Privacidade e Segurança, Gravação de Tela, reinicie o app e tente de novo.",
       "localNoDisplay": "Este computador não tem uma tela para compartilhar agora (ninguém está conectado ou a sessão está bloqueada). Desbloqueie e tente de novo.",
@@ -4082,113 +4082,113 @@
       "localWait": "Este computador ainda está verificando a tela. Espere alguns segundos e tente de novo.",
       "localWayland": "Mude este computador para uma sessão X11 (Wayland não é compatível) e abra a tela de novo.",
       "localWindows": "Desbloqueie o Windows e feche o que bloqueia a captura de tela (uma sessão remota ou um aviso seguro), e tente de novo. O Praxi roda neste PC, então nenhum comando de servidor é necessário.",
-      "locked": "Unlock the session on the server and check that the screen permission is granted, then try again.",
-      "platform": "This computer cannot show its screen. Use a Linux server with a desktop session or a Windows or macOS computer.",
-      "restart": "Restart the Praxi service on the server, then try again.",
-      "wait": "The server is still checking its screen. Wait a few seconds and refresh.",
-      "wayland": "Switch the server's desktop to an X11 session, then open the screen again."
+      "locked": "Desbloqueie a sessão no servidor e confirme que a permissão de tela foi concedida, depois tente de novo.",
+      "platform": "Este computador não pode mostrar a tela. Use um servidor Linux com sessão de desktop ou um computador Windows ou macOS.",
+      "restart": "Reinicie o serviço do Praxi no servidor e tente de novo.",
+      "wait": "O servidor ainda está verificando a tela. Espere alguns segundos e atualize.",
+      "wayland": "Mude o desktop do servidor para uma sessão X11 e abra a tela de novo."
     },
     "noTargets": "No screen targets reported yet.",
-    "openScreen": "Open screen",
-    "otherOwner": "Controlled by {{owner}}",
-    "outcomeHint": "What did you complete? (optional)",
+    "openScreen": "Abrir tela",
+    "otherOwner": "Controlado por {{owner}}",
+    "outcomeHint": "O que você concluiu? (opcional)",
     "outcomes": {
-      "application_opened": "Opened app",
-      "login_completed": "Logged in",
+      "application_opened": "App aberto",
+      "login_completed": "Conectado",
       "none": "Just finished",
-      "other": "Other step"
+      "other": "Outra etapa"
     },
     "panelSummary": {
-      "acquiring": "Acquiring control…",
-      "active": "You have the wheel",
-      "empty": "No active screen",
-      "noScreenReason": "No screen: {{detail}}",
-      "paused": "Paused · Waiting for you",
-      "ready": "This computer · ready",
-      "unavailable": "Idle · Not active",
-      "watch": "Awake · Watching live"
+      "acquiring": "Assumindo o controle…",
+      "active": "Você está no volante",
+      "empty": "Nenhuma tela ativa",
+      "noScreenReason": "Sem tela: {{detail}}",
+      "paused": "Pausado · Esperando por você",
+      "ready": "Este computador · pronto",
+      "unavailable": "Ocioso · Inativo",
+      "watch": "Acordado · Acompanhando ao vivo"
     },
     "pausedBanner": {
-      "body": "You took over the bot's screen and it stayed paused, so the bot is waiting for you. Hand control back, or remove the pause so it carries on.",
-      "title": "Bot paused, waiting for you"
+      "body": "Você assumiu a tela do bot e ela ficou pausada, então o bot espera por você. Devolva o controle ou remova a pausa para que continue.",
+      "title": "Bot pausado, esperando por você"
     },
-    "privacyNotice": "Screen pixels cannot be redacted (may show passwords or OTPs); this stream stays in memory only and is never sent to model providers.",
+    "privacyNotice": "Os pixels da tela não podem ser ocultados (podem mostrar senhas ou códigos); este fluxo fica só na memória e nunca é enviado a provedores de modelo.",
     "quality": {
       "auto": "Auto",
-      "autoHint": "Sharp, and lighter automatically when this computer or the connection cannot keep up",
-      "high": "High",
-      "highHint": "Largest and sharpest picture (up to 1920×1080), uses the most data",
-      "label": "Picture quality",
-      "saver": "Data saver",
-      "saverHint": "Smaller picture, uses the least data"
+      "autoHint": "Nítida, e mais leve automaticamente quando este computador ou a conexão não acompanham",
+      "high": "Alta",
+      "highHint": "Maior e mais nítida imagem (até 1920×1080), usa mais dados",
+      "label": "Qualidade da imagem",
+      "saver": "Economia de dados",
+      "saverHint": "Imagem menor, usa menos dados"
     },
-    "queryFailed": "Could not load the screen list. It is retried automatically.",
-    "reacquireAction": "Reacquire control",
+    "queryFailed": "Não foi possível carregar a lista de telas. A tentativa é repetida automaticamente.",
+    "reacquireAction": "Recuperar controle",
     "reasons": {
-      "audit_failed": "Action could not be recorded in the audit log; paused safely.",
-      "browser_idle": "Browser is idle. Send a browser task to open a session before viewing.",
-      "disconnected": "The screen connection dropped and the bot is paused. Reacquire control, or clear the pause so the bot can run again.",
-      "drain_timeout": "Timed out waiting for bot screen actions to finish.",
-      "expired": "The view session expired. Reopen or refresh to watch again.",
-      "frame_budget_exceeded": "Quality reduced automatically to fit bandwidth budget.",
-      "geometry_changed": "Screen resolution changed. Waiting for a refreshed frame.",
-      "local_override": "Stopped locally. Clear the pause when ready to continue.",
-      "partial_injection": "Input could not be applied completely.",
-      "persistence_failed": "Control state could not be saved cleanly; paused safely.",
-      "rate_limited": "Input temporarily slowed down due to rate limits.",
-      "refresh_pending": "Waiting for the target to publish a fresh frame.",
-      "remote_node_live_view": "Remote host live view is not available on this connection.",
-      "reset_failed": "Could not verify input key reset cleanly; paused safely.",
-      "restart": "The background service restarted while you had control. Clear the pause when you want the bot to continue.",
-      "resync_required": "Screen geometry or sequence updated; syncing with latest frame.",
-      "revoked": "Screen access for this device was revoked.",
-      "stale": "Frames became stale. Bots stay paused until a fresh frame arrives and you recover.",
-      "stream_stale": "No recent stream frames or heartbeats arrived; input locked safely.",
-      "unavailable": "Screen target is currently unavailable.",
-      "unsupported": "Screen streaming is not supported for this target."
+      "audit_failed": "A ação não pôde ser registrada no log de auditoria; pausada com segurança.",
+      "browser_idle": "O navegador está ocioso. Envie uma tarefa ao navegador para abrir uma sessão antes de visualizar.",
+      "disconnected": "A conexão com a tela caiu e o bot está pausado. Recupere o controle ou remova a pausa para que ele rode de novo.",
+      "drain_timeout": "Tempo esgotado esperando as ações de tela do bot terminarem.",
+      "expired": "A sessão expirou. Reabra ou atualize para assistir de novo.",
+      "frame_budget_exceeded": "Qualidade reduzida automaticamente para caber no orçamento de banda.",
+      "geometry_changed": "A resolução da tela mudou. Aguardando um quadro atualizado.",
+      "local_override": "Parado localmente. Remova a pausa quando quiser continuar.",
+      "partial_injection": "Não foi possível aplicar a entrada por completo.",
+      "persistence_failed": "Não foi possível salvar o estado de controle corretamente; pausado com segurança.",
+      "rate_limited": "A entrada foi temporariamente desacelerada por limites de taxa.",
+      "refresh_pending": "Aguardando o destino publicar um quadro novo.",
+      "remote_node_live_view": "A visualização ao vivo do host remoto não está disponível nesta conexão.",
+      "reset_failed": "Não foi possível verificar a liberação das teclas; pausado com segurança.",
+      "restart": "O serviço em segundo plano reiniciou enquanto você estava no controle. Remova a pausa quando quiser que o bot continue.",
+      "resync_required": "Geometria ou sequência da tela atualizada; sincronizando com o quadro mais recente.",
+      "revoked": "O acesso à tela para este dispositivo foi revogado.",
+      "stale": "Os quadros ficaram antigos. Os bots seguem pausados até chegar um quadro novo e você recuperar o controle.",
+      "stream_stale": "Não chegaram quadros ou sinais vitais recentes; entrada bloqueada com segurança.",
+      "unavailable": "A tela de destino não está disponível agora.",
+      "unsupported": "A transmissão de tela não é suportada para este destino."
     },
-    "reconnecting": "Reconnecting to the screen stream…",
+    "reconnecting": "Reconectando ao fluxo da tela…",
     "refresh": "Refresh targets",
-    "releaseFocus": "Leave keyboard",
-    "releaseOnClose": "Closing hands control back to the bot first.",
-    "retryDone": "Retry hand-back",
-    "retryingDone": "Handing back…",
-    "reviewApprovals": "Back to the chat",
-    "stageAlt": "Live screen preview for {{target}}",
-    "stageFocusPrompt": "Click the screen to type into it.",
-    "stageHint": "Interactive screen canvas. Click inside to focus, Shift+Esc to return to toolbar controls.",
+    "releaseFocus": "Sair do teclado",
+    "releaseOnClose": "Fechar devolve o controle ao bot primeiro.",
+    "retryDone": "Tentar devolver de novo",
+    "retryingDone": "Devolvendo…",
+    "reviewApprovals": "Voltar ao chat",
+    "stageAlt": "Prévia da tela ao vivo de {{target}}",
+    "stageFocusPrompt": "Clique na tela para digitar nela.",
+    "stageHint": "Tela interativa. Clique dentro para focar, Shift+Esc para voltar aos controles da barra.",
     "states": {
-      "acquiring": "Acquiring control…",
-      "active": "You are in control",
-      "checking": "Checking screens…",
-      "closed": "Closed",
-      "disconnected": "Connection lost",
-      "finishing": "Handing back…",
-      "noScreen": "No screen yet",
-      "paused": "Paused",
-      "queryFailed": "Could not load screens",
-      "stale": "No recent frames",
-      "unavailable": "Unavailable",
-      "watch": "Watching"
+      "acquiring": "Assumindo o controle…",
+      "active": "Você está no controle",
+      "checking": "Verificando telas…",
+      "closed": "Fechado",
+      "disconnected": "Conexão perdida",
+      "finishing": "Devolvendo…",
+      "noScreen": "Ainda sem tela",
+      "paused": "Pausado",
+      "queryFailed": "Não foi possível carregar as telas",
+      "stale": "Sem quadros recentes",
+      "unavailable": "Indisponível",
+      "watch": "Acompanhando"
     },
-    "targetLocked": "Finish control (“I'm done”) before switching the screen target.",
-    "targetsLabel": "Target screen",
-    "title": "Computer live view",
+    "targetLocked": "Termine o controle (“Pronto”) antes de trocar a tela de destino.",
+    "targetsLabel": "Tela de destino",
+    "title": "Visualização ao vivo do computador",
     "toolbar": {
-      "fitOff": "Fill the window",
-      "fitOn": "Back to normal size",
+      "fitOff": "Preencher a janela",
+      "fitOn": "Voltar ao tamanho normal",
       "keys": {
-        "exit": "Leave the screen view",
-        "fit": "Fill the window / normal size",
-        "release": "Leave the screen to use the buttons",
-        "takeover": "Take control"
+        "exit": "Sair da visualização da tela",
+        "fit": "Preencher a janela / tamanho normal",
+        "release": "Sair da tela para usar os botões",
+        "takeover": "Assumir controle"
       },
-      "shortcuts": "Keyboard shortcuts",
-      "takeoverHint": "Take control of this screen yourself (Ctrl+Shift+D). The bots pause until you hand it back.",
+      "shortcuts": "Atalhos de teclado",
+      "takeoverHint": "Assuma o controle desta tela (Ctrl+Shift+D). Os bots ficam pausados até você devolver.",
       "view": "Exibição"
     },
-    "viewOnly": "View only",
-    "watchAction": "Take control"
+    "viewOnly": "Só visualizar",
+    "watchAction": "Assumir controle"
   },
   "localInstall": {
     "cancel": "Stop download",
@@ -4805,84 +4805,84 @@
     "unpinOnTop": "Deixar de manter em primeiro plano"
   },
   "profileShare": {
-    "back": "Back",
-    "categories": "Categories it may use",
+    "back": "Voltar",
+    "categories": "Categorias que pode usar",
     "category": {
-      "accounts": "Accounts",
-      "browser": "Browser",
+      "accounts": "Contas",
+      "browser": "Navegador",
       "desktop": "Desktop",
-      "fs": "Files",
-      "messaging": "Messaging",
-      "money": "Money",
-      "remote": "Remote",
+      "fs": "Arquivos",
+      "messaging": "Mensagens",
+      "money": "Dinheiro",
+      "remote": "Remoto",
       "script": "Scripts",
-      "shell": "Commands",
-      "system": "System"
+      "shell": "Comandos",
+      "system": "Sistema"
     },
     "categoryLevel": {
-      "allow": "allowed",
-      "ask": "asks first",
-      "deny": "blocked"
+      "allow": "permitido",
+      "ask": "pergunta primeiro",
+      "deny": "bloqueado"
     },
-    "chooseFile": "Choose a profile file…",
-    "computerFiles": "Let file tools use this whole computer",
-    "computerFilesHint": "Off: the bot has no file access until you pick folders for it, and shell commands and scripts stay unavailable.",
-    "create": "Create bot",
-    "export": "Export profile",
-    "exportHint": "Save this bot's shareable profile: name, instructions, model choice, tools and permission level. Never secrets, memory, chats, folders or devices.",
-    "exportSaveFirst": "Save your changes first: the profile is built from the saved bot.",
-    "exported": "Profile of {{name}} saved as a file.",
-    "level": "Highest permission level",
-    "levelHint": "The bot never gets more than this, whatever the file asks for.",
-    "levelLine": "The file asks for “{{requested}}”. The bot will get “{{granted}}”.",
+    "chooseFile": "Escolha um arquivo de perfil…",
+    "computerFiles": "Deixar ferramentas de arquivo usarem este computador inteiro",
+    "computerFilesHint": "Desligado: o bot não tem acesso a arquivos até você escolher pastas para ele, e comandos de shell e scripts ficam indisponíveis.",
+    "create": "Criar bot",
+    "export": "Exportar perfil",
+    "exportHint": "Salve o perfil compartilhável deste bot: nome, instruções, modelo, ferramentas e nível de permissão. Nunca segredos, memória, chats, pastas ou dispositivos.",
+    "exportSaveFirst": "Salve suas alterações primeiro: o perfil é montado a partir do bot salvo.",
+    "exported": "Perfil de {{name}} salvo como arquivo.",
+    "level": "Maior nível de permissão",
+    "levelHint": "O bot nunca recebe mais do que isto, independentemente do que o arquivo peça.",
+    "levelLine": "O arquivo pede “{{requested}}”. O bot receberá “{{granted}}”.",
     "levels": {
-      "approve-destructive": "Balanced",
-      "full": "Free",
-      "read-and-draft": "Ask first",
-      "read-only": "Read only"
+      "approve-destructive": "Equilibrado",
+      "full": "Gratuito",
+      "read-and-draft": "Perguntar primeiro",
+      "read-only": "Somente leitura"
     },
-    "name": "Name",
-    "noModel": "The model this profile prefers is not set up here. The app's default model will be used.",
+    "name": "Nome",
+    "noModel": "O modelo preferido por este perfil não está configurado aqui. Será usado o modelo padrão do app.",
     "note": {
-      "files_none": "No file access until you choose folders for this bot.",
-      "level_lowered": "Lowered to “{{subject}}”: the file asked for more than you allowed.",
-      "model_cli_dropped": "“{{subject}}” is a command-line engine, which a profile cannot choose. It was left out.",
-      "model_dropped": "Model “{{subject}}” is not set up here and was left out.",
-      "model_unavailable": "“{{subject}}” is not set up here.",
-      "rule_lowered": "A rule for “{{subject}}” asked for more than you allowed and was lowered.",
-      "schedules_not_created": "The scheduled task ideas were not created.",
-      "skill_missing": "Skill “{{subject}}” is not installed here.",
-      "tool_dropped_binding": "“{{subject}}” points at a connected app or account. Those never travel in a profile and were left out.",
-      "tool_dropped_unknown": "Tool “{{subject}}” does not exist here and was left out.",
-      "tools_all_unknown": "None of the listed tools exist here, so the bot only gets its basic helper tools."
+      "files_none": "Sem acesso a arquivos até você escolher pastas para este bot.",
+      "level_lowered": "Reduzido para “{{subject}}”: o arquivo pediu mais do que você permitiu.",
+      "model_cli_dropped": "“{{subject}}” é um motor de linha de comando, que um perfil não pode escolher. Foi deixado de fora.",
+      "model_dropped": "O modelo “{{subject}}” não está configurado aqui e foi deixado de fora.",
+      "model_unavailable": "“{{subject}}” não está configurado aqui.",
+      "rule_lowered": "Uma regra para “{{subject}}” pediu mais do que você permitiu e foi reduzida.",
+      "schedules_not_created": "As ideias de tarefas agendadas não foram criadas.",
+      "skill_missing": "A skill “{{subject}}” não está instalada aqui.",
+      "tool_dropped_binding": "“{{subject}}” aponta para um app ou conta conectada. Isso nunca vai em um perfil e ficou de fora.",
+      "tool_dropped_unknown": "A ferramenta “{{subject}}” não existe aqui e foi deixada de fora.",
+      "tools_all_unknown": "Nenhuma das ferramentas listadas existe aqui, então o bot recebe só as ferramentas básicas."
     },
-    "notes": "What was changed or left out",
-    "otherFile": "Other file…",
-    "persona": "Instructions (persona)",
-    "personaEmpty": "(none)",
-    "personaHint": "Written by whoever made this profile. Read it: it tells the bot how to behave.",
-    "pickHint": "Choose a bot profile file (.json). Nothing is created until you have seen what it may do.",
+    "notes": "O que mudou ou ficou de fora",
+    "otherFile": "Outro arquivo…",
+    "persona": "Instruções (personalidade)",
+    "personaEmpty": "(nenhum)",
+    "personaHint": "Escrito por quem criou este perfil. Leia: diz ao bot como se comportar.",
+    "pickHint": "Escolha um arquivo de perfil de bot (.json). Nada é criado até você ver o que ele pode fazer.",
     "reach": {
-      "browser": "Can use a browser",
-      "desktop": "Can control the desktop",
-      "files": "Can read or change files on this computer",
-      "ownComputer": "Can act on your own computer",
-      "scripts": "Can run scripts",
-      "shell": "Can run shell commands"
+      "browser": "Pode usar um navegador",
+      "desktop": "Pode controlar o desktop",
+      "files": "Pode ler ou alterar arquivos neste computador",
+      "ownComputer": "Pode agir no seu próprio computador",
+      "scripts": "Pode executar scripts",
+      "shell": "Pode executar comandos de shell"
     },
-    "reachNone": "It cannot run commands, change files, use the desktop, browser or scripts.",
-    "schedules": "Scheduled task ideas",
-    "schedulesHint": "These are only suggestions. No schedule is created.",
-    "skillInstalled": "installed here",
-    "skillMissing": "not installed",
-    "skills": "Skills it expects",
-    "skillsHint": "Nothing is installed or trusted by this import. Skills you have installed keep their own review.",
-    "subtitle": "See what this bot would be allowed to do before it is created.",
-    "title": "Import a bot profile",
-    "tooLarge": "This file is larger than 64 KiB and cannot be a bot profile.",
-    "toolsAll": "Tools: every tool, within the permission level.",
-    "toolsOnly": "Tools: {{tools}}",
-    "willDo": "What it will be allowed to do"
+    "reachNone": "Não pode executar comandos, alterar arquivos, usar o desktop, o navegador ou scripts.",
+    "schedules": "Ideias de tarefas agendadas",
+    "schedulesHint": "São só sugestões. Nenhum agendamento é criado.",
+    "skillInstalled": "instalado aqui",
+    "skillMissing": "não instalado",
+    "skills": "Skills que ele espera",
+    "skillsHint": "Nada é instalado ou confiado por esta importação. As skills que você instalou mantêm sua própria revisão.",
+    "subtitle": "Veja o que este bot poderá fazer antes de ele ser criado.",
+    "title": "Importar perfil de bot",
+    "tooLarge": "Este arquivo tem mais de 64 KiB e não pode ser um perfil de bot.",
+    "toolsAll": "Ferramentas: todas, dentro do nível de permissão.",
+    "toolsOnly": "Ferramentas: {{tools}}",
+    "willDo": "O que ele poderá fazer"
   },
   "queued": {
     "label": "Queued.",
@@ -7025,29 +7025,29 @@
     "label": "What's new"
   },
   "widget": {
-    "dismissStop": "Hide the Stop indicator (the main window keeps its status)",
-    "dragHandleAria": "Drag floating control widget",
-    "giveBack": "Give back",
-    "hotkeyHint": "Stop in app: {{hotkey}}",
-    "humanDrivingStep": "You are in control — bot desktop actions are refused.",
-    "idleStep": "No active bot run.",
-    "pause": "Pause",
-    "pausedStep": "Run paused — waiting to resume.",
-    "refusedBadge": "{{count}} bot actions refused",
-    "refusedBadge_one": "{{count}} bot action refused",
-    "refusedBadge_other": "{{count}} bot actions refused",
-    "resume": "Resume",
+    "dismissStop": "Ocultar o indicador de Parar (a janela principal mantém o status)",
+    "dragHandleAria": "Arrastar widget flutuante de controle",
+    "giveBack": "Devolver",
+    "hotkeyHint": "Parar no app: {{hotkey}}",
+    "humanDrivingStep": "Você está no controle — ações de desktop do bot são recusadas.",
+    "idleStep": "Nenhuma execução de bot ativa.",
+    "pause": "Pausar",
+    "pausedStep": "Execução pausada — esperando para retomar.",
+    "refusedBadge": "{{count}} ações do bot recusadas",
+    "refusedBadge_one": "{{count}} ação do bot recusada",
+    "refusedBadge_other": "{{count}} ações do bot recusadas",
+    "resume": "Retomar",
     "status": {
-      "bot_driving": "Bot Driving",
-      "human_driving": "You are in control",
-      "idle": "Idle",
-      "paused": "Paused"
+      "bot_driving": "Bot no controle",
+      "human_driving": "Você está no controle",
+      "idle": "Ocioso",
+      "paused": "Pausado"
     },
-    "stop": "Stop",
-    "stopConfirmed": "Stopped — every run confirmed",
-    "stopPending": "Stopping — confirming every run…",
-    "stopUnknown": "Stopping — could not confirm with the app yet",
-    "takeTheWheel": "Take the wheel"
+    "stop": "Parar",
+    "stopConfirmed": "Parado — todas as execuções confirmadas",
+    "stopPending": "Parando — confirmando cada execução…",
+    "stopUnknown": "Parando — ainda não foi possível confirmar com o app",
+    "takeTheWheel": "Assumir o volante"
   },
   "window": {
     "close": "Close",
