@@ -597,7 +597,7 @@ mod tests {
 
         let unnamed = Device {
             name: "  ".to_owned(),
-            ..device
+            ..device.clone()
         };
         assert!(
             super::peer_label(&unnamed).starts_with("\"<unnamed desktop>\""),
@@ -607,7 +607,7 @@ mod tests {
         // A name chosen by the peer must not be able to inject a new log line.
         let hostile = Device {
             name: "PC\nwarning: fake owner action".to_owned(),
-            ..device
+            ..device.clone()
         };
         let label = super::peer_label(&hostile);
         assert!(!label.contains('\n'), "{label}");
