@@ -3412,166 +3412,166 @@
     }
   },
   "firstRun": {
-    "back": "Back",
+    "back": "Voltar",
     "bot": {
-      "createFailed": "Your bot could not be created. Nothing was saved. Try again in a moment.",
+      "createFailed": "Não foi possível criar seu bot. Nada foi salvo. Tente novamente em instantes.",
       "defaultName": "Praxi",
-      "noService": "Praxi's background service is not running yet. Wait a few seconds and try again.",
+      "noService": "O serviço em segundo plano do Praxi ainda não está rodando. Aguarde alguns segundos e tente novamente.",
       "recap": "IA: {{model}} · Liberdade: {{level}}",
-      "subtitle": "Give it a name and a look. You can change both later.",
-      "title": "Meet your bot",
-      "tryTitle": "Try this first",
-      "whereBody": "Your bot runs on this computer while Praxi-Bot is open. It only touches the folders you share with it.",
-      "whereLater": "Want it to keep working when your computer is off? You can add a server later in Settings. You do not need one now.",
-      "whereTitle": "Where your bot runs"
+      "subtitle": "Escolha um nome e dê uma olhada. Você pode mudar tudo depois.",
+      "title": "Dê um nome ao seu bot",
+      "tryTitle": "Experimente isso primeiro",
+      "whereBody": "Seu bot roda neste computador enquanto o Praxi-Bot estiver aberto. Ele só acessa as pastas que você compartilhar com ele.",
+      "whereLater": "Quer que ele continue trabalhando com o computador desligado? Adicione um servidor depois, em Configurações. Você não precisa de um agora.",
+      "whereTitle": "Onde seu bot roda"
     },
     "brain": {
-      "another": "Escolher outra",
-      "change": "Change",
-      "checking": "Checking…",
+      "another": "Escolher outro",
+      "change": "Alterar",
+      "checking": "Verificando…",
       "choices": "Como você quer começar?",
-      "cliReady": "{{name}} is ready",
-      "cliSub": "Your subscription · no key needed",
-      "cliSubAccount": "{{account}} · no key needed",
-      "connect": "Connect",
-      "connected": "Connected",
-      "connectedModel": "Connected · {{count}} model",
-      "connectedModels": "Connected · {{count}} models",
-      "foundTitle": "Already on this computer",
+      "cliReady": "{{name}} está pronto",
+      "cliSub": "Sua assinatura · sem chave necessária",
+      "cliSubAccount": "{{account}} · sem chave necessária",
+      "connect": "Conectar",
+      "connected": "Conectado",
+      "connectedModel": "Conectado · {{count}} modelo",
+      "connectedModels": "Conectado · {{count}} modelos",
+      "foundTitle": "Já está neste computador",
       "freeSteps": {
-        "one": "Press “Get my key”. A Google page opens in your browser.",
-        "three": "Come back here and paste it below. Praxi-Bot checks it right away.",
-        "two": "Sign in with Google and press “Create API key”. Then copy the key."
+        "one": "Toque em “Quero minha chave”. Uma página do Google abre no seu navegador.",
+        "three": "Volte aqui e cole a chave abaixo. O Praxi-Bot verifica na hora.",
+        "two": "Entre com sua conta Google e toque em “Create API key”. Depois copie a chave."
       },
-      "freeSub": "Google Gemini has a free plan. It takes about two minutes and you only need a Google account.",
-      "freeTitle": "Use a free model",
-      "getFreeKey": "Get my key",
-      "getKey": "Get a key",
+      "freeSub": "O Google Gemini tem um plano gratuito. Leva cerca de dois minutos com uma conta Google.",
+      "freeTitle": "Usar um modelo gratuito",
+      "getFreeKey": "Quero minha chave",
+      "getKey": "Pegar uma chave",
       "here": {
-        "sub": "{{names}} · não precisa de chave",
-        "title": "Usar o que já está neste computador"
+        "sub": "{{names}} · sem chave necessária",
+        "title": "Usar o que já está aqui"
       },
-      "hide": "Hide key",
-      "keyHint": "Saved in your system keychain. It is never shown again.",
-      "keyLabel": "{{name}} API key",
-      "keyPlaceholder": "Paste your key here",
+      "hide": "Ocultar chave",
+      "keyHint": "Salva no cofre de chaves do sistema. Nunca será mostrada de novo.",
+      "keyLabel": "Chave de API {{name}}",
+      "keyPlaceholder": "Cole sua chave aqui",
       "keyProblem": {
-        "address": "That looks like a web address, not a key. Go back to the key page and copy the key itself.",
-        "prefix": "This does not look like a key from this service. You can still try it, but check you copied the right one.",
-        "short": "That is too short for a key. Copy the whole key, it is a long line of letters and numbers."
+        "address": "Isso parece um endereço da web, não uma chave. Volte à página da chave e copie a chave em si.",
+        "prefix": "Isso não parece uma chave deste serviço. Você ainda pode tentar, mas confira se copiou a certa.",
+        "short": "É curta demais para uma chave. Copie a chave inteira: é uma linha longa de letras e números."
       },
-      "laterNote": "Not ready? Press “I will add this later” at the top. You can look around, and your bot starts answering as soon as you add a model in Settings → AI.",
+      "laterNote": "Ainda não está pronto? Toque em \"Vou adicionar depois\" no topo. Dê uma olhada primeiro; adicione um modelo em Configurações → IA quando quiser.",
       "local": {
-        "llamacpp": "llama.cpp server",
+        "llamacpp": "Servidor llama.cpp",
         "lmstudio": "LM Studio"
       },
-      "localSubMany": "{{count}} models installed",
-      "localSubOne": "{{count}} model installed",
-      "localTitle": "Also running on this computer",
-      "looking": "Looking for what is already on this computer…",
-      "model": "Model",
+      "localSubMany": "{{count}} modelos instalados",
+      "localSubOne": "{{count}} modelo instalado",
+      "localTitle": "Também rodando neste computador",
+      "looking": "Procurando o que já está neste computador…",
+      "model": "Modelo",
       "more": {
         "hint": "Modelos que rodam neste computador, sem internet.",
         "toggle": "Mais formas de conectar"
       },
       "own": {
         "sub": "Da Anthropic, OpenAI, OpenRouter ou DeepSeek.",
-        "title": "Tenho uma chave de acesso"
+        "title": "Tenho minha própria chave"
       },
-      "paste": "Paste",
+      "paste": "Colar",
       "providers": {
         "anthropic": {
           "name": "Anthropic",
-          "sub": "Claude models"
+          "sub": "Modelos Claude"
         },
         "gemini": {
-          "badge": "Free tier",
+          "badge": "Plano gratuito",
           "name": "Google Gemini",
-          "sub": "Fast, with a generous free quota"
+          "sub": "Rápido, com uma cota generosa no plano gratuito"
         },
         "ollama": {
-          "found": "Running here",
+          "found": "Rodando aqui",
           "name": "Ollama",
-          "sub": "Models on this computer, no key"
+          "sub": "Modelos neste computador, sem chave"
         },
         "openai": {
-          "name": "OpenAI-compatible",
+          "name": "Compatível com OpenAI",
           "sub": "OpenAI, OpenRouter, DeepSeek"
         }
       },
-      "recommended": "Recommended",
-      "show": "Show key",
-      "subtitle": "Esta é a IA que pensa pelo seu bot. Você pode trocá-la quando quiser.",
-      "title": "Conecte uma IA",
-      "useCli": "Use {{name}}"
+      "recommended": "Recomendado",
+      "show": "Mostrar chave",
+      "subtitle": "É isso que pensa pelo seu bot. Você pode trocar depois.",
+      "title": "Conectar uma IA",
+      "useCli": "Usar {{name}}"
     },
-    "creating": "Creating…",
+    "creating": "Criando…",
     "errors": {
-      "badKey": "{{name}} did not accept this key. Check that you copied all of it, then paste it again.",
-      "noModels": "{{name}} accepted the key but listed no models. Try again in a moment.",
-      "offline": "Could not reach {{name}}. Check your internet connection and try again.",
-      "ollamaDown": "Ollama does not seem to be running. Open the Ollama app (or run `ollama serve` in a terminal), then choose it again.",
-      "ollamaNoModels": "Ollama is running but has no models installed. In a terminal run `ollama pull {{model}}` (a small model), then choose Ollama again.",
-      "unavailable": "Keys can only be saved from the desktop app on this computer.",
-      "unknown": "Something went wrong while connecting {{name}}. Try again, or add the key later in Settings → AI."
+      "badKey": "{{name}} não aceitou esta chave. Confira se copiou tudo e cole novamente.",
+      "noModels": "{{name}} aceitou a chave, mas não listou modelos. Tente novamente em instantes.",
+      "offline": "Não foi possível alcançar {{name}}. Verifique sua conexão com a internet e tente novamente.",
+      "ollamaDown": "Parece que o Ollama não está rodando. Abra o aplicativo Ollama (ou execute `ollama serve` no terminal) e tente de novo.",
+      "ollamaNoModels": "O Ollama está rodando, mas não tem modelos. No terminal, execute `ollama pull {{model}}` e escolha Ollama novamente.",
+      "unavailable": "Chaves só podem ser salvas pelo aplicativo desktop neste computador.",
+      "unknown": "Algo deu errado ao conectar {{name}}. Tente novamente ou adicione a chave depois em Configurações → IA."
     },
-    "finishHint": "Finish setup",
+    "finishHint": "Concluir configuração",
     "freedom": {
-      "alwaysMoney": "Payments always need your confirmation.",
-      "alwaysStop": "Press {{hotkey}} with Praxi-Bot focused, or click “Stop” in the floating widget. In the Windows desktop app, the shortcut also works while another app has focus.",
-      "alwaysTitle": "Always on, whatever you pick",
+      "alwaysMoney": "Pagamentos sempre pedem sua confirmação.",
+      "alwaysStop": "Pressione {{hotkey}} com o Praxi-Bot em foco, ou clique em “Parar” no widget flutuante. No aplicativo desktop Windows, o atalho também funciona com outro app em foco.",
+      "alwaysTitle": "Sempre ligado, seja qual for sua escolha",
       "levels": {
         "ask": {
           "examples": [
-            "Asks before saving or editing a file",
-            "Asks before clicking or typing for you",
-            "Asks before running a command"
+            "Pergunta antes de salvar ou editar um arquivo",
+            "Pergunta antes de clicar ou digitar por você",
+            "Pergunta antes de executar um comando"
           ],
-          "pitch": "Checks with you before it changes anything. Good while you get to know it."
+          "pitch": "Confere com você antes de mudar qualquer coisa. Ótimo enquanto você o conhece."
         },
         "auto": {
           "examples": [
-            "Edits and deletes ordinary files on its own",
-            "Runs commands and sends messages on its own",
-            "Always stops for payments"
+            "Edita e apaga arquivos comuns por conta própria",
+            "Executa comandos e envia mensagens por conta própria",
+            "Sempre para antes de pagamentos"
           ],
-          "pitch": "Gets on with it. Stops only for payments and a short never-list."
+          "pitch": "Vai em frente. Para só em pagamentos e numa curta lista de comandos proibidos."
         },
         "balanced": {
           "examples": [
-            "Reads files and checks your screen without asking",
-            "Asks before deleting or sending",
-            "Shows you what it wants to do first"
+            "Lê arquivos e olha sua tela sem perguntar",
+            "Pergunta antes de apagar ou enviar",
+            "Mostra o que quer fazer primeiro"
           ],
-          "pitch": "Looks around on its own, asks before it changes or sends anything."
+          "pitch": "Explora por conta própria, mas pergunta antes de mudar ou enviar qualquer coisa."
         }
       },
-      "recommended": "Recommended",
-      "subtitle": "Decide how much your bot may do without asking. Every bot can have its own level later.",
-      "title": "How much freedom?"
+      "recommended": "Recomendado",
+      "subtitle": "Escolha o quanto seu bot pode fazer sem perguntar. Cada bot pode ter seu próprio nível depois.",
+      "title": "O quanto ele pode fazer sozinho?"
     },
-    "help": "Need help?",
-    "language": "Language",
-    "next": "Continue",
-    "progress": "Step {{current}} of {{total}}",
+    "help": "Precisa de ajuda?",
+    "language": "Idioma",
+    "next": "Continuar",
+    "progress": "Etapa {{current}} de {{total}}",
     "prompts": {
-      "draft": "Help me write a short, friendly message to a neighbour",
-      "folder": "Summarise this folder",
-      "plan": "Planeje uma viagem de três dias para Lisboa para mim",
-      "screen": "What is on my screen right now?"
+      "draft": "Me ajude a escrever uma mensagem curta e simpática para um vizinho",
+      "folder": "Resuma esta pasta",
+      "plan": "Planeje uma viagem de três dias a Lisboa para mim",
+      "screen": "O que está na minha tela agora?"
     },
     "service": {
-      "body": "Praxi starts it automatically. Wait a few seconds and try again; if it keeps failing, restart the app.",
-      "retry": "Try again",
-      "title": "Praxi's background service is not running yet"
+      "body": "O Praxi inicia isso automaticamente. Aguarde alguns segundos e tente novamente, ou reinicie o app.",
+      "retry": "Tentar novamente",
+      "title": "O serviço do Praxi ainda não está rodando"
     },
-    "skip": "I will add this later",
-    "skipTip": "Look around first. You can finish the setup later from the Finish setup button.",
-    "start": "Start",
+    "skip": "Vou adicionar depois",
+    "skipTip": "Dê uma olhada primeiro. Conclua a configuração depois, pelo botão Concluir configuração.",
+    "start": "Começar",
     "steps": {
-      "bot": "Your bot",
+      "bot": "Seu bot",
       "brain": "Conectar",
-      "freedom": "Freedom"
+      "freedom": "Liberdade"
     }
   },
   "folderTrust": {
